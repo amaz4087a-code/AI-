@@ -1,0 +1,22 @@
+name: Scheduled Crawl
+
+on:
+  schedule:
+    - cron: "0 6 * * *"  # 每天 UTC 6:00 = 北京时间 14:00
+  workflow_dispatch:       # 允许手动触发
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run crawler
+        run: |
+          pip install scrapy pymysql
+          scrapy crawl weather
+        env:
+          MYSQL_HOST: ${{ secrets.MYSQL_HOST }}
+          MYSQL_PORT: ${{ secrets.MYSQL_PORT }}
+          MYSQL_USER: ${{ secrets.MYSQL_USER }}
+          MYSQL_PASSWORD: ${{ secrets.MYSQL_PASSWORD }}
+          MYSQL_DB: ${{ secrets.MYSQL_DB }}

@@ -1,0 +1,1132 @@
+﻿city,province,date,max_temp,min_temp,weather,wind_dir,wind_level,source_url
+北京,北京市,2026-05-17,18,17,Light rain,E,5,https://wttr.in/%E5%8C%97%E4%BA%AC?format=j1&lang=zh
+北京,北京市,2026-05-18,27,17,Light rain,E,5,https://wttr.in/%E5%8C%97%E4%BA%AC?format=j1&lang=zh
+北京,北京市,2026-05-19,26,19,Overcast,E,5,https://wttr.in/%E5%8C%97%E4%BA%AC?format=j1&lang=zh
+天津,天津市,2026-05-17,19,18,Patchy rain nearby,SE,6,https://wttr.in/%E5%A4%A9%E6%B4%A5?format=j1&lang=zh
+天津,天津市,2026-05-18,21,17,Moderate rain,SE,6,https://wttr.in/%E5%A4%A9%E6%B4%A5?format=j1&lang=zh
+天津,天津市,2026-05-19,24,16,Cloudy,SE,6,https://wttr.in/%E5%A4%A9%E6%B4%A5?format=j1&lang=zh
+上海,上海市,2026-05-17,27,19,Clear,SE,25,https://wttr.in/%E4%B8%8A%E6%B5%B7?format=j1&lang=zh
+上海,上海市,2026-05-18,27,20,Clear,SE,25,https://wttr.in/%E4%B8%8A%E6%B5%B7?format=j1&lang=zh
+上海,上海市,2026-05-19,22,20,Partly Cloudy,SE,25,https://wttr.in/%E4%B8%8A%E6%B5%B7?format=j1&lang=zh
+重庆,重庆市,2026-05-17,22,21,Mist,SW,4,https://wttr.in/%E9%87%8D%E5%BA%86?format=j1&lang=zh
+重庆,重庆市,2026-05-18,23,21,Mist,SW,4,https://wttr.in/%E9%87%8D%E5%BA%86?format=j1&lang=zh
+重庆,重庆市,2026-05-19,25,20,Cloudy,SW,4,https://wttr.in/%E9%87%8D%E5%BA%86?format=j1&lang=zh
+石家庄,河北省,2026-05-17,19,18,Mist,SE,6,https://wttr.in/%E7%9F%B3%E5%AE%B6%E5%BA%84?format=j1&lang=zh
+石家庄,河北省,2026-05-18,26,16,Moderate rain,SE,6,https://wttr.in/%E7%9F%B3%E5%AE%B6%E5%BA%84?format=j1&lang=zh
+石家庄,河北省,2026-05-19,23,17,Clear,SE,6,https://wttr.in/%E7%9F%B3%E5%AE%B6%E5%BA%84?format=j1&lang=zh
+唐山,河北省,2026-05-17,18,17,Patchy light drizzle,SSE,4,https://wttr.in/%E5%94%90%E5%B1%B1?format=j1&lang=zh
+唐山,河北省,2026-05-18,20,15,Moderate rain,SSE,4,https://wttr.in/%E5%94%90%E5%B1%B1?format=j1&lang=zh
+唐山,河北省,2026-05-19,24,15,Partly Cloudy,SSE,4,https://wttr.in/%E5%94%90%E5%B1%B1?format=j1&lang=zh
+秦皇岛,河北省,2026-05-17,16,15,Patchy rain nearby,SSW,6,https://wttr.in/%E7%A7%A6%E7%9A%87%E5%B2%9B?format=j1&lang=zh
+秦皇岛,河北省,2026-05-18,16,14,Patchy light rain,SSW,6,https://wttr.in/%E7%A7%A6%E7%9A%87%E5%B2%9B?format=j1&lang=zh
+秦皇岛,河北省,2026-05-19,20,14,Clear,SSW,6,https://wttr.in/%E7%A7%A6%E7%9A%87%E5%B2%9B?format=j1&lang=zh
+邯郸,河北省,2026-05-17,21,18,Light rain shower,SE,6,https://wttr.in/%E9%82%AF%E9%83%B8?format=j1&lang=zh
+邯郸,河北省,2026-05-18,26,17,Heavy rain,SE,6,https://wttr.in/%E9%82%AF%E9%83%B8?format=j1&lang=zh
+邯郸,河北省,2026-05-19,21,17,Clear,SE,6,https://wttr.in/%E9%82%AF%E9%83%B8?format=j1&lang=zh
+邢台,河北省,2026-05-17,21,18,Light drizzle,SE,8,https://wttr.in/%E9%82%A2%E5%8F%B0?format=j1&lang=zh
+邢台,河北省,2026-05-18,26,17,Moderate rain,SE,8,https://wttr.in/%E9%82%A2%E5%8F%B0?format=j1&lang=zh
+邢台,河北省,2026-05-19,22,17,Partly Cloudy,SE,8,https://wttr.in/%E9%82%A2%E5%8F%B0?format=j1&lang=zh
+保定,河北省,2026-05-17,19,17,Light drizzle,ESE,5,https://wttr.in/%E4%BF%9D%E5%AE%9A?format=j1&lang=zh
+保定,河北省,2026-05-18,26,16,Light rain,ESE,5,https://wttr.in/%E4%BF%9D%E5%AE%9A?format=j1&lang=zh
+保定,河北省,2026-05-19,24,16,Partly Cloudy,ESE,5,https://wttr.in/%E4%BF%9D%E5%AE%9A?format=j1&lang=zh
+张家口,河北省,2026-05-17,22,15,Partly Cloudy,SSE,8,https://wttr.in/%E5%BC%A0%E5%AE%B6%E5%8F%A3?format=j1&lang=zh
+张家口,河北省,2026-05-18,28,14,Clear,SSE,8,https://wttr.in/%E5%BC%A0%E5%AE%B6%E5%8F%A3?format=j1&lang=zh
+张家口,河北省,2026-05-19,27,15,Clear,SSE,8,https://wttr.in/%E5%BC%A0%E5%AE%B6%E5%8F%A3?format=j1&lang=zh
+承德,河北省,2026-05-17,17,15,Light drizzle,SSW,6,https://wttr.in/%E6%89%BF%E5%BE%B7?format=j1&lang=zh
+承德,河北省,2026-05-18,26,13,Fog,SSW,6,https://wttr.in/%E6%89%BF%E5%BE%B7?format=j1&lang=zh
+承德,河北省,2026-05-19,25,16,Overcast,SSW,6,https://wttr.in/%E6%89%BF%E5%BE%B7?format=j1&lang=zh
+沧州,河北省,2026-05-17,21,18,Patchy rain nearby,E,6,https://wttr.in/%E6%B2%A7%E5%B7%9E?format=j1&lang=zh
+沧州,河北省,2026-05-18,22,17,Light rain,E,6,https://wttr.in/%E6%B2%A7%E5%B7%9E?format=j1&lang=zh
+沧州,河北省,2026-05-19,24,16,Overcast,E,6,https://wttr.in/%E6%B2%A7%E5%B7%9E?format=j1&lang=zh
+廊坊,河北省,2026-05-17,19,17,Light rain,ENE,4,https://wttr.in/%E5%BB%8A%E5%9D%8A?format=j1&lang=zh
+廊坊,河北省,2026-05-18,24,17,Moderate rain,ENE,4,https://wttr.in/%E5%BB%8A%E5%9D%8A?format=j1&lang=zh
+廊坊,河北省,2026-05-19,25,17,Overcast,ENE,4,https://wttr.in/%E5%BB%8A%E5%9D%8A?format=j1&lang=zh
+衡水,河北省,2026-05-17,21,18,Light drizzle,SE,9,https://wttr.in/%E8%A1%A1%E6%B0%B4?format=j1&lang=zh
+衡水,河北省,2026-05-18,25,17,Heavy rain,SE,9,https://wttr.in/%E8%A1%A1%E6%B0%B4?format=j1&lang=zh
+衡水,河北省,2026-05-19,23,17,Partly Cloudy,SE,9,https://wttr.in/%E8%A1%A1%E6%B0%B4?format=j1&lang=zh
+雄安,河北省,2026-05-17,19,18,Light drizzle,SSE,6,https://wttr.in/%E9%9B%84%E5%AE%89?format=j1&lang=zh
+雄安,河北省,2026-05-18,23,17,Moderate rain,SSE,6,https://wttr.in/%E9%9B%84%E5%AE%89?format=j1&lang=zh
+雄安,河北省,2026-05-19,23,17,Cloudy,SSE,6,https://wttr.in/%E9%9B%84%E5%AE%89?format=j1&lang=zh
+太原,山西省,2026-05-17,17,15,Light rain shower,NE,6,https://wttr.in/%E5%A4%AA%E5%8E%9F?format=j1&lang=zh
+太原,山西省,2026-05-18,24,12,Patchy rain nearby,NE,6,https://wttr.in/%E5%A4%AA%E5%8E%9F?format=j1&lang=zh
+太原,山西省,2026-05-19,24,13,Clear,NE,6,https://wttr.in/%E5%A4%AA%E5%8E%9F?format=j1&lang=zh
+大同,山西省,2026-05-17,21,15,Patchy rain nearby,ESE,10,https://wttr.in/%E5%A4%A7%E5%90%8C?format=j1&lang=zh
+大同,山西省,2026-05-18,26,13,Clear,ESE,10,https://wttr.in/%E5%A4%A7%E5%90%8C?format=j1&lang=zh
+大同,山西省,2026-05-19,27,16,Clear,ESE,10,https://wttr.in/%E5%A4%A7%E5%90%8C?format=j1&lang=zh
+阳泉,山西省,2026-05-17,17,15,Mist,ENE,7,https://wttr.in/%E9%98%B3%E6%B3%89?format=j1&lang=zh
+阳泉,山西省,2026-05-18,24,15,Light drizzle,ENE,7,https://wttr.in/%E9%98%B3%E6%B3%89?format=j1&lang=zh
+阳泉,山西省,2026-05-19,22,14,Clear,ENE,7,https://wttr.in/%E9%98%B3%E6%B3%89?format=j1&lang=zh
+长治,山西省,2026-05-17,20,16,Patchy rain nearby,SSE,6,https://wttr.in/%E9%95%BF%E6%B2%BB?format=j1&lang=zh
+长治,山西省,2026-05-18,23,15,Moderate rain,SSE,6,https://wttr.in/%E9%95%BF%E6%B2%BB?format=j1&lang=zh
+长治,山西省,2026-05-19,22,13,Partly Cloudy,SSE,6,https://wttr.in/%E9%95%BF%E6%B2%BB?format=j1&lang=zh
+晋城,山西省,2026-05-17,18,17,Light drizzle,SE,10,https://wttr.in/%E6%99%8B%E5%9F%8E?format=j1&lang=zh
+晋城,山西省,2026-05-18,24,17,Light rain,SE,10,https://wttr.in/%E6%99%8B%E5%9F%8E?format=j1&lang=zh
+晋城,山西省,2026-05-19,26,15,Clear,SE,10,https://wttr.in/%E6%99%8B%E5%9F%8E?format=j1&lang=zh
+朔州,山西省,2026-05-17,19,12,Patchy rain nearby,ENE,12,https://wttr.in/%E6%9C%94%E5%B7%9E?format=j1&lang=zh
+朔州,山西省,2026-05-18,25,10,Clear,ENE,12,https://wttr.in/%E6%9C%94%E5%B7%9E?format=j1&lang=zh
+朔州,山西省,2026-05-19,26,13,Clear,ENE,12,https://wttr.in/%E6%9C%94%E5%B7%9E?format=j1&lang=zh
+运城,山西省,2026-05-17,20,18,Patchy rain nearby,SSE,5,https://wttr.in/%E8%BF%90%E5%9F%8E?format=j1&lang=zh
+运城,山西省,2026-05-18,27,16,Patchy rain nearby,SSE,5,https://wttr.in/%E8%BF%90%E5%9F%8E?format=j1&lang=zh
+运城,山西省,2026-05-19,27,16,Overcast,SSE,5,https://wttr.in/%E8%BF%90%E5%9F%8E?format=j1&lang=zh
+晋中,山西省,2026-05-17,20,17,Light rain shower,ENE,12,https://wttr.in/%E6%99%8B%E4%B8%AD?format=j1&lang=zh
+晋中,山西省,2026-05-18,27,16,Patchy rain nearby,ENE,12,https://wttr.in/%E6%99%8B%E4%B8%AD?format=j1&lang=zh
+晋中,山西省,2026-05-19,27,16,Clear,ENE,12,https://wttr.in/%E6%99%8B%E4%B8%AD?format=j1&lang=zh
+忻州,山西省,2026-05-17,18,15,Overcast,SE,5,https://wttr.in/%E5%BF%BB%E5%B7%9E?format=j1&lang=zh
+忻州,山西省,2026-05-18,28,12,Clear,SE,5,https://wttr.in/%E5%BF%BB%E5%B7%9E?format=j1&lang=zh
+忻州,山西省,2026-05-19,27,14,Clear,SE,5,https://wttr.in/%E5%BF%BB%E5%B7%9E?format=j1&lang=zh
+临汾,山西省,2026-05-17,20,19,Patchy rain nearby,NNE,7,https://wttr.in/%E4%B8%B4%E6%B1%BE?format=j1&lang=zh
+临汾,山西省,2026-05-18,29,18,Light drizzle,NNE,7,https://wttr.in/%E4%B8%B4%E6%B1%BE?format=j1&lang=zh
+临汾,山西省,2026-05-19,29,18,Partly Cloudy,NNE,7,https://wttr.in/%E4%B8%B4%E6%B1%BE?format=j1&lang=zh
+吕梁,山西省,2026-05-17,20,14,Patchy rain nearby,NW,11,https://wttr.in/%E5%90%95%E6%A2%81?format=j1&lang=zh
+吕梁,山西省,2026-05-18,27,11,Clear,NW,11,https://wttr.in/%E5%90%95%E6%A2%81?format=j1&lang=zh
+吕梁,山西省,2026-05-19,26,15,Clear,NW,11,https://wttr.in/%E5%90%95%E6%A2%81?format=j1&lang=zh
+呼和浩特,内蒙古自治区,2026-05-17,20,11,Clear,NW,4,https://wttr.in/%E5%91%BC%E5%92%8C%E6%B5%A9%E7%89%B9?format=j1&lang=zh
+呼和浩特,内蒙古自治区,2026-05-18,24,11,Clear,NW,4,https://wttr.in/%E5%91%BC%E5%92%8C%E6%B5%A9%E7%89%B9?format=j1&lang=zh
+呼和浩特,内蒙古自治区,2026-05-19,26,13,Patchy rain nearby,NW,4,https://wttr.in/%E5%91%BC%E5%92%8C%E6%B5%A9%E7%89%B9?format=j1&lang=zh
+包头,内蒙古自治区,2026-05-17,23,13,Clear,WNW,6,https://wttr.in/%E5%8C%85%E5%A4%B4?format=j1&lang=zh
+包头,内蒙古自治区,2026-05-18,27,15,Clear,WNW,6,https://wttr.in/%E5%8C%85%E5%A4%B4?format=j1&lang=zh
+包头,内蒙古自治区,2026-05-19,26,16,Patchy rain nearby,WNW,6,https://wttr.in/%E5%8C%85%E5%A4%B4?format=j1&lang=zh
+乌海,内蒙古自治区,2026-05-17,24,15,Clear,WNW,13,https://wttr.in/%E4%B9%8C%E6%B5%B7?format=j1&lang=zh
+乌海,内蒙古自治区,2026-05-18,27,15,Clear,WNW,13,https://wttr.in/%E4%B9%8C%E6%B5%B7?format=j1&lang=zh
+乌海,内蒙古自治区,2026-05-19,29,17,Clear,WNW,13,https://wttr.in/%E4%B9%8C%E6%B5%B7?format=j1&lang=zh
+赤峰,内蒙古自治区,2026-05-17,26,17,Patchy rain nearby,WSW,28,https://wttr.in/%E8%B5%A4%E5%B3%B0?format=j1&lang=zh
+赤峰,内蒙古自治区,2026-05-18,27,17,Partly Cloudy,WSW,28,https://wttr.in/%E8%B5%A4%E5%B3%B0?format=j1&lang=zh
+赤峰,内蒙古自治区,2026-05-19,27,14,Cloudy,WSW,28,https://wttr.in/%E8%B5%A4%E5%B3%B0?format=j1&lang=zh
+通辽,内蒙古自治区,2026-05-17,27,16,Partly Cloudy,SSW,35,https://wttr.in/%E9%80%9A%E8%BE%BD?format=j1&lang=zh
+通辽,内蒙古自治区,2026-05-18,24,15,Clear,SSW,35,https://wttr.in/%E9%80%9A%E8%BE%BD?format=j1&lang=zh
+通辽,内蒙古自治区,2026-05-19,27,14,Patchy rain nearby,SSW,35,https://wttr.in/%E9%80%9A%E8%BE%BD?format=j1&lang=zh
+鄂尔多斯,内蒙古自治区,2026-05-17,19,11,Clear,NNE,13,https://wttr.in/%E9%84%82%E5%B0%94%E5%A4%9A%E6%96%AF?format=j1&lang=zh
+鄂尔多斯,内蒙古自治区,2026-05-18,24,14,Clear,NNE,13,https://wttr.in/%E9%84%82%E5%B0%94%E5%A4%9A%E6%96%AF?format=j1&lang=zh
+鄂尔多斯,内蒙古自治区,2026-05-19,25,15,Clear,NNE,13,https://wttr.in/%E9%84%82%E5%B0%94%E5%A4%9A%E6%96%AF?format=j1&lang=zh
+呼伦贝尔,内蒙古自治区,2026-05-17,8,6,Partly Cloudy,E,29,https://wttr.in/%E5%91%BC%E4%BC%A6%E8%B4%9D%E5%B0%94?format=j1&lang=zh
+呼伦贝尔,内蒙古自治区,2026-05-18,13,6,Light drizzle,E,29,https://wttr.in/%E5%91%BC%E4%BC%A6%E8%B4%9D%E5%B0%94?format=j1&lang=zh
+呼伦贝尔,内蒙古自治区,2026-05-19,16,6,Cloudy,E,29,https://wttr.in/%E5%91%BC%E4%BC%A6%E8%B4%9D%E5%B0%94?format=j1&lang=zh
+巴彦淖尔,内蒙古自治区,2026-05-17,23,13,Clear,WSW,12,https://wttr.in/%E5%B7%B4%E5%BD%A6%E6%B7%96%E5%B0%94?format=j1&lang=zh
+巴彦淖尔,内蒙古自治区,2026-05-18,25,13,Clear,WSW,12,https://wttr.in/%E5%B7%B4%E5%BD%A6%E6%B7%96%E5%B0%94?format=j1&lang=zh
+巴彦淖尔,内蒙古自治区,2026-05-19,23,14,Partly Cloudy,WSW,12,https://wttr.in/%E5%B7%B4%E5%BD%A6%E6%B7%96%E5%B0%94?format=j1&lang=zh
+乌兰察布,内蒙古自治区,2026-05-17,18,10,Patchy rain nearby,SSE,4,https://wttr.in/%E4%B9%8C%E5%85%B0%E5%AF%9F%E5%B8%83?format=j1&lang=zh
+乌兰察布,内蒙古自治区,2026-05-18,22,11,Clear,SSE,4,https://wttr.in/%E4%B9%8C%E5%85%B0%E5%AF%9F%E5%B8%83?format=j1&lang=zh
+乌兰察布,内蒙古自治区,2026-05-19,24,12,Cloudy,SSE,4,https://wttr.in/%E4%B9%8C%E5%85%B0%E5%AF%9F%E5%B8%83?format=j1&lang=zh
+兴安盟,内蒙古自治区,2026-05-17,12,7,Light rain,NE,6,https://wttr.in/%E5%85%B4%E5%AE%89%E7%9B%9F?format=j1&lang=zh
+兴安盟,内蒙古自治区,2026-05-18,12,6,Patchy rain nearby,NE,6,https://wttr.in/%E5%85%B4%E5%AE%89%E7%9B%9F?format=j1&lang=zh
+兴安盟,内蒙古自治区,2026-05-19,21,5,Partly Cloudy,NE,6,https://wttr.in/%E5%85%B4%E5%AE%89%E7%9B%9F?format=j1&lang=zh
+锡林郭勒盟,内蒙古自治区,2026-05-17,16,9,Patchy rain nearby,W,28,https://wttr.in/%E9%94%A1%E6%9E%97%E9%83%AD%E5%8B%92%E7%9B%9F?format=j1&lang=zh
+锡林郭勒盟,内蒙古自治区,2026-05-18,22,7,Clear,W,28,https://wttr.in/%E9%94%A1%E6%9E%97%E9%83%AD%E5%8B%92%E7%9B%9F?format=j1&lang=zh
+锡林郭勒盟,内蒙古自治区,2026-05-19,25,11,Clear,W,28,https://wttr.in/%E9%94%A1%E6%9E%97%E9%83%AD%E5%8B%92%E7%9B%9F?format=j1&lang=zh
+阿拉善盟,内蒙古自治区,2026-05-17,23,17,Partly Cloudy,NNW,13,https://wttr.in/%E9%98%BF%E6%8B%89%E5%96%84%E7%9B%9F?format=j1&lang=zh
+阿拉善盟,内蒙古自治区,2026-05-18,26,14,Clear,NNW,13,https://wttr.in/%E9%98%BF%E6%8B%89%E5%96%84%E7%9B%9F?format=j1&lang=zh
+阿拉善盟,内蒙古自治区,2026-05-19,27,16,Clear,NNW,13,https://wttr.in/%E9%98%BF%E6%8B%89%E5%96%84%E7%9B%9F?format=j1&lang=zh
+沈阳,辽宁省,2026-05-17,24,18,Clear,SSW,22,https://wttr.in/%E6%B2%88%E9%98%B3?format=j1&lang=zh
+沈阳,辽宁省,2026-05-18,19,16,Patchy light drizzle,SSW,22,https://wttr.in/%E6%B2%88%E9%98%B3?format=j1&lang=zh
+沈阳,辽宁省,2026-05-19,28,15,Clear,SSW,22,https://wttr.in/%E6%B2%88%E9%98%B3?format=j1&lang=zh
+大连,辽宁省,2026-05-17,19,15,Overcast,SSE,14,https://wttr.in/%E5%A4%A7%E8%BF%9E?format=j1&lang=zh
+大连,辽宁省,2026-05-18,16,15,Clear,SSE,14,https://wttr.in/%E5%A4%A7%E8%BF%9E?format=j1&lang=zh
+大连,辽宁省,2026-05-19,17,15,Cloudy,SSE,14,https://wttr.in/%E5%A4%A7%E8%BF%9E?format=j1&lang=zh
+鞍山,辽宁省,2026-05-17,25,16,Partly Cloudy,SW,27,https://wttr.in/%E9%9E%8D%E5%B1%B1?format=j1&lang=zh
+鞍山,辽宁省,2026-05-18,22,15,Patchy rain nearby,SW,27,https://wttr.in/%E9%9E%8D%E5%B1%B1?format=j1&lang=zh
+鞍山,辽宁省,2026-05-19,27,14,Clear,SW,27,https://wttr.in/%E9%9E%8D%E5%B1%B1?format=j1&lang=zh
+抚顺,辽宁省,2026-05-17,25,15,Clear,SW,20,https://wttr.in/%E6%8A%9A%E9%A1%BA?format=j1&lang=zh
+抚顺,辽宁省,2026-05-18,19,14,Patchy light drizzle,SW,20,https://wttr.in/%E6%8A%9A%E9%A1%BA?format=j1&lang=zh
+抚顺,辽宁省,2026-05-19,27,12,Clear,SW,20,https://wttr.in/%E6%8A%9A%E9%A1%BA?format=j1&lang=zh
+本溪,辽宁省,2026-05-17,24,13,Overcast,SSW,17,https://wttr.in/%E6%9C%AC%E6%BA%AA?format=j1&lang=zh
+本溪,辽宁省,2026-05-18,21,13,Partly Cloudy,SSW,17,https://wttr.in/%E6%9C%AC%E6%BA%AA?format=j1&lang=zh
+本溪,辽宁省,2026-05-19,25,12,Clear,SSW,17,https://wttr.in/%E6%9C%AC%E6%BA%AA?format=j1&lang=zh
+丹东,辽宁省,2026-05-17,23,12,Clear,SSW,23,https://wttr.in/%E4%B8%B9%E4%B8%9C?format=j1&lang=zh
+丹东,辽宁省,2026-05-18,22,12,Clear,SSW,23,https://wttr.in/%E4%B8%B9%E4%B8%9C?format=j1&lang=zh
+丹东,辽宁省,2026-05-19,25,15,Patchy rain nearby,SSW,23,https://wttr.in/%E4%B8%B9%E4%B8%9C?format=j1&lang=zh
+锦州,辽宁省,2026-05-17,17,15,Partly Cloudy,SSW,19,https://wttr.in/%E9%94%A6%E5%B7%9E?format=j1&lang=zh
+锦州,辽宁省,2026-05-18,16,13,Light rain,SSW,19,https://wttr.in/%E9%94%A6%E5%B7%9E?format=j1&lang=zh
+锦州,辽宁省,2026-05-19,23,13,Mist,SSW,19,https://wttr.in/%E9%94%A6%E5%B7%9E?format=j1&lang=zh
+营口,辽宁省,2026-05-17,20,16,Partly Cloudy,SW,23,https://wttr.in/%E8%90%A5%E5%8F%A3?format=j1&lang=zh
+营口,辽宁省,2026-05-18,19,16,Partly Cloudy,SW,23,https://wttr.in/%E8%90%A5%E5%8F%A3?format=j1&lang=zh
+营口,辽宁省,2026-05-19,22,15,Partly Cloudy,SW,23,https://wttr.in/%E8%90%A5%E5%8F%A3?format=j1&lang=zh
+阜新,辽宁省,2026-05-17,21,17,Partly Cloudy,SSW,24,https://wttr.in/%E9%98%9C%E6%96%B0?format=j1&lang=zh
+阜新,辽宁省,2026-05-18,18,14,Patchy rain nearby,SSW,24,https://wttr.in/%E9%98%9C%E6%96%B0?format=j1&lang=zh
+阜新,辽宁省,2026-05-19,26,13,Partly Cloudy,SSW,24,https://wttr.in/%E9%98%9C%E6%96%B0?format=j1&lang=zh
+辽阳,辽宁省,2026-05-17,25,17,Partly Cloudy,SW,21,https://wttr.in/%E8%BE%BD%E9%98%B3?format=j1&lang=zh
+辽阳,辽宁省,2026-05-18,21,16,Patchy rain nearby,SW,21,https://wttr.in/%E8%BE%BD%E9%98%B3?format=j1&lang=zh
+辽阳,辽宁省,2026-05-19,27,14,Clear,SW,21,https://wttr.in/%E8%BE%BD%E9%98%B3?format=j1&lang=zh
+盘锦,辽宁省,2026-05-17,22,17,Clear,SW,26,https://wttr.in/%E7%9B%98%E9%94%A6?format=j1&lang=zh
+盘锦,辽宁省,2026-05-18,16,15,Light drizzle,SW,26,https://wttr.in/%E7%9B%98%E9%94%A6?format=j1&lang=zh
+盘锦,辽宁省,2026-05-19,25,14,Clear,SW,26,https://wttr.in/%E7%9B%98%E9%94%A6?format=j1&lang=zh
+铁岭,辽宁省,2026-05-17,25,17,Clear,SSW,33,https://wttr.in/%E9%93%81%E5%B2%AD?format=j1&lang=zh
+铁岭,辽宁省,2026-05-18,17,14,Light drizzle,SSW,33,https://wttr.in/%E9%93%81%E5%B2%AD?format=j1&lang=zh
+铁岭,辽宁省,2026-05-19,27,13,Cloudy,SSW,33,https://wttr.in/%E9%93%81%E5%B2%AD?format=j1&lang=zh
+朝阳,辽宁省,2026-05-17,25,17,Patchy rain nearby,SSW,24,https://wttr.in/%E6%9C%9D%E9%98%B3?format=j1&lang=zh
+朝阳,辽宁省,2026-05-18,20,15,Light drizzle,SSW,24,https://wttr.in/%E6%9C%9D%E9%98%B3?format=j1&lang=zh
+朝阳,辽宁省,2026-05-19,27,13,Cloudy,SSW,24,https://wttr.in/%E6%9C%9D%E9%98%B3?format=j1&lang=zh
+葫芦岛,辽宁省,2026-05-17,17,14,Partly Cloudy,SSW,19,https://wttr.in/%E8%91%AB%E8%8A%A6%E5%B2%9B?format=j1&lang=zh
+葫芦岛,辽宁省,2026-05-18,15,13,Light rain,SSW,19,https://wttr.in/%E8%91%AB%E8%8A%A6%E5%B2%9B?format=j1&lang=zh
+葫芦岛,辽宁省,2026-05-19,20,13,Mist,SSW,19,https://wttr.in/%E8%91%AB%E8%8A%A6%E5%B2%9B?format=j1&lang=zh
+长春,吉林省,2026-05-17,24,16,Partly Cloudy,SSW,24,https://wttr.in/%E9%95%BF%E6%98%A5?format=j1&lang=zh
+长春,吉林省,2026-05-18,20,15,Light rain shower,SSW,24,https://wttr.in/%E9%95%BF%E6%98%A5?format=j1&lang=zh
+长春,吉林省,2026-05-19,23,13,Clear,SSW,24,https://wttr.in/%E9%95%BF%E6%98%A5?format=j1&lang=zh
+吉林,吉林省,2026-05-17,21,14,Partly Cloudy,SSW,13,https://wttr.in/%E5%90%89%E6%9E%97?format=j1&lang=zh
+吉林,吉林省,2026-05-18,16,12,Patchy light rain,SSW,13,https://wttr.in/%E5%90%89%E6%9E%97?format=j1&lang=zh
+吉林,吉林省,2026-05-19,23,12,Mist,SSW,13,https://wttr.in/%E5%90%89%E6%9E%97?format=j1&lang=zh
+四平,吉林省,2026-05-17,25,16,Clear,SSW,30,https://wttr.in/%E5%9B%9B%E5%B9%B3?format=j1&lang=zh
+四平,吉林省,2026-05-18,17,13,Partly Cloudy,SSW,30,https://wttr.in/%E5%9B%9B%E5%B9%B3?format=j1&lang=zh
+四平,吉林省,2026-05-19,25,13,Cloudy,SSW,30,https://wttr.in/%E5%9B%9B%E5%B9%B3?format=j1&lang=zh
+辽源,吉林省,2026-05-17,23,15,Clear,SSW,23,https://wttr.in/%E8%BE%BD%E6%BA%90?format=j1&lang=zh
+辽源,吉林省,2026-05-18,16,12,Patchy rain nearby,SSW,23,https://wttr.in/%E8%BE%BD%E6%BA%90?format=j1&lang=zh
+辽源,吉林省,2026-05-19,24,12,Mist,SSW,23,https://wttr.in/%E8%BE%BD%E6%BA%90?format=j1&lang=zh
+通化,吉林省,2026-05-17,24,11,Clear,SW,19,https://wttr.in/%E9%80%9A%E5%8C%96?format=j1&lang=zh
+通化,吉林省,2026-05-18,20,11,Partly Cloudy,SW,19,https://wttr.in/%E9%80%9A%E5%8C%96?format=j1&lang=zh
+通化,吉林省,2026-05-19,23,13,Overcast,SW,19,https://wttr.in/%E9%80%9A%E5%8C%96?format=j1&lang=zh
+白山,吉林省,2026-05-17,20,15,Clear,N,11,https://wttr.in/%E7%99%BD%E5%B1%B1?format=j1&lang=zh
+白山,吉林省,2026-05-18,23,15,Clear,N,11,https://wttr.in/%E7%99%BD%E5%B1%B1?format=j1&lang=zh
+白山,吉林省,2026-05-19,22,18,Clear,N,11,https://wttr.in/%E7%99%BD%E5%B1%B1?format=j1&lang=zh
+松原,吉林省,2026-05-17,25,14,Cloudy,SSW,35,https://wttr.in/%E6%9D%BE%E5%8E%9F?format=j1&lang=zh
+松原,吉林省,2026-05-18,21,12,Clear,SSW,35,https://wttr.in/%E6%9D%BE%E5%8E%9F?format=j1&lang=zh
+松原,吉林省,2026-05-19,24,12,Clear,SSW,35,https://wttr.in/%E6%9D%BE%E5%8E%9F?format=j1&lang=zh
+白城,吉林省,2026-05-17,22,11,Light drizzle,WNW,15,https://wttr.in/%E7%99%BD%E5%9F%8E?format=j1&lang=zh
+白城,吉林省,2026-05-18,18,11,Partly Cloudy,WNW,15,https://wttr.in/%E7%99%BD%E5%9F%8E?format=j1&lang=zh
+白城,吉林省,2026-05-19,24,11,Clear,WNW,15,https://wttr.in/%E7%99%BD%E5%9F%8E?format=j1&lang=zh
+延边,吉林省,2026-05-17,24,14,Partly Cloudy,E,13,https://wttr.in/%E5%BB%B6%E8%BE%B9?format=j1&lang=zh
+延边,吉林省,2026-05-18,23,12,Patchy rain nearby,E,13,https://wttr.in/%E5%BB%B6%E8%BE%B9?format=j1&lang=zh
+延边,吉林省,2026-05-19,24,11,Partly Cloudy,E,13,https://wttr.in/%E5%BB%B6%E8%BE%B9?format=j1&lang=zh
+哈尔滨,黑龙江省,2026-05-17,20,12,Patchy rain nearby,SSE,15,https://wttr.in/%E5%93%88%E5%B0%94%E6%BB%A8?format=j1&lang=zh
+哈尔滨,黑龙江省,2026-05-18,19,13,Light rain shower,SSE,15,https://wttr.in/%E5%93%88%E5%B0%94%E6%BB%A8?format=j1&lang=zh
+哈尔滨,黑龙江省,2026-05-19,23,11,Clear,SSE,15,https://wttr.in/%E5%93%88%E5%B0%94%E6%BB%A8?format=j1&lang=zh
+齐齐哈尔,黑龙江省,2026-05-17,9,8,Partly Cloudy,ENE,16,https://wttr.in/%E9%BD%90%E9%BD%90%E5%93%88%E5%B0%94?format=j1&lang=zh
+齐齐哈尔,黑龙江省,2026-05-18,20,9,Patchy rain nearby,ENE,16,https://wttr.in/%E9%BD%90%E9%BD%90%E5%93%88%E5%B0%94?format=j1&lang=zh
+齐齐哈尔,黑龙江省,2026-05-19,22,10,Clear,ENE,16,https://wttr.in/%E9%BD%90%E9%BD%90%E5%93%88%E5%B0%94?format=j1&lang=zh
+鸡西,黑龙江省,2026-05-17,19,7,Clear,SSE,13,https://wttr.in/%E9%B8%A1%E8%A5%BF?format=j1&lang=zh
+鸡西,黑龙江省,2026-05-18,22,12,Patchy rain nearby,SSE,13,https://wttr.in/%E9%B8%A1%E8%A5%BF?format=j1&lang=zh
+鸡西,黑龙江省,2026-05-19,21,10,Partly Cloudy,SSE,13,https://wttr.in/%E9%B8%A1%E8%A5%BF?format=j1&lang=zh
+鹤岗,黑龙江省,2026-05-17,11,6,Partly Cloudy,S,4,https://wttr.in/%E9%B9%A4%E5%B2%97?format=j1&lang=zh
+鹤岗,黑龙江省,2026-05-18,12,8,Light drizzle,S,4,https://wttr.in/%E9%B9%A4%E5%B2%97?format=j1&lang=zh
+鹤岗,黑龙江省,2026-05-19,22,6,Clear,S,4,https://wttr.in/%E9%B9%A4%E5%B2%97?format=j1&lang=zh
+双鸭山,黑龙江省,2026-05-17,17,4,Clear,WSW,4,https://wttr.in/%E5%8F%8C%E9%B8%AD%E5%B1%B1?format=j1&lang=zh
+双鸭山,黑龙江省,2026-05-18,11,9,Cloudy,WSW,4,https://wttr.in/%E5%8F%8C%E9%B8%AD%E5%B1%B1?format=j1&lang=zh
+双鸭山,黑龙江省,2026-05-19,21,6,Partly Cloudy,WSW,4,https://wttr.in/%E5%8F%8C%E9%B8%AD%E5%B1%B1?format=j1&lang=zh
+大庆,黑龙江省,2026-05-17,18,11,Patchy rain nearby,ESE,19,https://wttr.in/%E5%A4%A7%E5%BA%86?format=j1&lang=zh
+大庆,黑龙江省,2026-05-18,13,9,Partly Cloudy,ESE,19,https://wttr.in/%E5%A4%A7%E5%BA%86?format=j1&lang=zh
+大庆,黑龙江省,2026-05-19,23,10,Clear,ESE,19,https://wttr.in/%E5%A4%A7%E5%BA%86?format=j1&lang=zh
+伊春,黑龙江省,2026-05-17,8,6,Partly Cloudy,ENE,4,https://wttr.in/%E4%BC%8A%E6%98%A5?format=j1&lang=zh
+伊春,黑龙江省,2026-05-18,11,7,Light rain,ENE,4,https://wttr.in/%E4%BC%8A%E6%98%A5?format=j1&lang=zh
+伊春,黑龙江省,2026-05-19,20,5,Clear,ENE,4,https://wttr.in/%E4%BC%8A%E6%98%A5?format=j1&lang=zh
+佳木斯,黑龙江省,2026-05-17,16,6,Partly Cloudy,SW,6,https://wttr.in/%E4%BD%B3%E6%9C%A8%E6%96%AF?format=j1&lang=zh
+佳木斯,黑龙江省,2026-05-18,12,9,Patchy rain nearby,SW,6,https://wttr.in/%E4%BD%B3%E6%9C%A8%E6%96%AF?format=j1&lang=zh
+佳木斯,黑龙江省,2026-05-19,22,7,Partly Cloudy,SW,6,https://wttr.in/%E4%BD%B3%E6%9C%A8%E6%96%AF?format=j1&lang=zh
+七台河,黑龙江省,2026-05-17,20,7,Clear,SW,10,https://wttr.in/%E4%B8%83%E5%8F%B0%E6%B2%B3?format=j1&lang=zh
+七台河,黑龙江省,2026-05-18,20,11,Overcast,SW,10,https://wttr.in/%E4%B8%83%E5%8F%B0%E6%B2%B3?format=j1&lang=zh
+七台河,黑龙江省,2026-05-19,21,8,Partly Cloudy,SW,10,https://wttr.in/%E4%B8%83%E5%8F%B0%E6%B2%B3?format=j1&lang=zh
+牡丹江,黑龙江省,2026-05-17,18,10,Clear,SW,5,https://wttr.in/%E7%89%A1%E4%B8%B9%E6%B1%9F?format=j1&lang=zh
+牡丹江,黑龙江省,2026-05-18,21,12,Cloudy,SW,5,https://wttr.in/%E7%89%A1%E4%B8%B9%E6%B1%9F?format=j1&lang=zh
+牡丹江,黑龙江省,2026-05-19,21,8,Patchy rain nearby,SW,5,https://wttr.in/%E7%89%A1%E4%B8%B9%E6%B1%9F?format=j1&lang=zh
+黑河,黑龙江省,2026-05-17,16,9,Overcast,WNW,6,https://wttr.in/%E9%BB%91%E6%B2%B3?format=j1&lang=zh
+黑河,黑龙江省,2026-05-18,18,6,Partly Cloudy,WNW,6,https://wttr.in/%E9%BB%91%E6%B2%B3?format=j1&lang=zh
+黑河,黑龙江省,2026-05-19,21,6,Clear,WNW,6,https://wttr.in/%E9%BB%91%E6%B2%B3?format=j1&lang=zh
+绥化,黑龙江省,2026-05-17,12,9,Partly Cloudy,ESE,14,https://wttr.in/%E7%BB%A5%E5%8C%96?format=j1&lang=zh
+绥化,黑龙江省,2026-05-18,14,9,Mist,ESE,14,https://wttr.in/%E7%BB%A5%E5%8C%96?format=j1&lang=zh
+绥化,黑龙江省,2026-05-19,23,8,Clear,ESE,14,https://wttr.in/%E7%BB%A5%E5%8C%96?format=j1&lang=zh
+大兴安岭,黑龙江省,2026-05-17,6,4,Light rain,ESE,11,https://wttr.in/%E5%A4%A7%E5%85%B4%E5%AE%89%E5%B2%AD?format=j1&lang=zh
+大兴安岭,黑龙江省,2026-05-18,6,3,Patchy rain nearby,ESE,11,https://wttr.in/%E5%A4%A7%E5%85%B4%E5%AE%89%E5%B2%AD?format=j1&lang=zh
+大兴安岭,黑龙江省,2026-05-19,17,4,Mist,ESE,11,https://wttr.in/%E5%A4%A7%E5%85%B4%E5%AE%89%E5%B2%AD?format=j1&lang=zh
+南京,江苏省,2026-05-17,31,19,Clear,SE,23,https://wttr.in/%E5%8D%97%E4%BA%AC?format=j1&lang=zh
+南京,江苏省,2026-05-18,30,19,Clear,SE,23,https://wttr.in/%E5%8D%97%E4%BA%AC?format=j1&lang=zh
+南京,江苏省,2026-05-19,21,20,Light drizzle,SE,23,https://wttr.in/%E5%8D%97%E4%BA%AC?format=j1&lang=zh
+无锡,江苏省,2026-05-17,28,20,Clear,SSE,27,https://wttr.in/%E6%97%A0%E9%94%A1?format=j1&lang=zh
+无锡,江苏省,2026-05-18,28,20,Clear,SSE,27,https://wttr.in/%E6%97%A0%E9%94%A1?format=j1&lang=zh
+无锡,江苏省,2026-05-19,20,19,Partly Cloudy,SSE,27,https://wttr.in/%E6%97%A0%E9%94%A1?format=j1&lang=zh
+徐州,江苏省,2026-05-17,31,18,Clear,SSE,27,https://wttr.in/%E5%BE%90%E5%B7%9E?format=j1&lang=zh
+徐州,江苏省,2026-05-18,20,18,Partly Cloudy,SSE,27,https://wttr.in/%E5%BE%90%E5%B7%9E?format=j1&lang=zh
+徐州,江苏省,2026-05-19,19,17,Light drizzle,SSE,27,https://wttr.in/%E5%BE%90%E5%B7%9E?format=j1&lang=zh
+常州,江苏省,2026-05-17,29,20,Clear,SSE,31,https://wttr.in/%E5%B8%B8%E5%B7%9E?format=j1&lang=zh
+常州,江苏省,2026-05-18,29,20,Clear,SSE,31,https://wttr.in/%E5%B8%B8%E5%B7%9E?format=j1&lang=zh
+常州,江苏省,2026-05-19,20,19,Patchy rain nearby,SSE,31,https://wttr.in/%E5%B8%B8%E5%B7%9E?format=j1&lang=zh
+苏州,江苏省,2026-05-17,29,19,Clear,SSE,26,https://wttr.in/%E8%8B%8F%E5%B7%9E?format=j1&lang=zh
+苏州,江苏省,2026-05-18,29,20,Clear,SSE,26,https://wttr.in/%E8%8B%8F%E5%B7%9E?format=j1&lang=zh
+苏州,江苏省,2026-05-19,21,19,Partly Cloudy,SSE,26,https://wttr.in/%E8%8B%8F%E5%B7%9E?format=j1&lang=zh
+南通,江苏省,2026-05-17,27,19,Clear,SE,30,https://wttr.in/%E5%8D%97%E9%80%9A?format=j1&lang=zh
+南通,江苏省,2026-05-18,28,20,Clear,SE,30,https://wttr.in/%E5%8D%97%E9%80%9A?format=j1&lang=zh
+南通,江苏省,2026-05-19,21,19,Partly Cloudy,SE,30,https://wttr.in/%E5%8D%97%E9%80%9A?format=j1&lang=zh
+连云港,江苏省,2026-05-17,30,16,Clear,SSE,24,https://wttr.in/%E8%BF%9E%E4%BA%91%E6%B8%AF?format=j1&lang=zh
+连云港,江苏省,2026-05-18,26,17,Clear,SSE,24,https://wttr.in/%E8%BF%9E%E4%BA%91%E6%B8%AF?format=j1&lang=zh
+连云港,江苏省,2026-05-19,18,17,Moderate rain,SSE,24,https://wttr.in/%E8%BF%9E%E4%BA%91%E6%B8%AF?format=j1&lang=zh
+淮安,江苏省,2026-05-17,31,18,Clear,SSE,30,https://wttr.in/%E6%B7%AE%E5%AE%89?format=j1&lang=zh
+淮安,江苏省,2026-05-18,26,18,Partly Cloudy,SSE,30,https://wttr.in/%E6%B7%AE%E5%AE%89?format=j1&lang=zh
+淮安,江苏省,2026-05-19,19,18,Light rain,SSE,30,https://wttr.in/%E6%B7%AE%E5%AE%89?format=j1&lang=zh
+盐城,江苏省,2026-05-17,30,17,Clear,SSE,28,https://wttr.in/%E7%9B%90%E5%9F%8E?format=j1&lang=zh
+盐城,江苏省,2026-05-18,29,18,Clear,SSE,28,https://wttr.in/%E7%9B%90%E5%9F%8E?format=j1&lang=zh
+盐城,江苏省,2026-05-19,19,18,Patchy rain nearby,SSE,28,https://wttr.in/%E7%9B%90%E5%9F%8E?format=j1&lang=zh
+扬州,江苏省,2026-05-17,29,18,Clear,SSE,31,https://wttr.in/%E6%89%AC%E5%B7%9E?format=j1&lang=zh
+扬州,江苏省,2026-05-18,27,19,Cloudy,SSE,31,https://wttr.in/%E6%89%AC%E5%B7%9E?format=j1&lang=zh
+扬州,江苏省,2026-05-19,19,18,Moderate rain,SSE,31,https://wttr.in/%E6%89%AC%E5%B7%9E?format=j1&lang=zh
+镇江,江苏省,2026-05-17,30,19,Clear,SE,29,https://wttr.in/%E9%95%87%E6%B1%9F?format=j1&lang=zh
+镇江,江苏省,2026-05-18,30,18,Partly Cloudy,SE,29,https://wttr.in/%E9%95%87%E6%B1%9F?format=j1&lang=zh
+镇江,江苏省,2026-05-19,21,19,Light rain shower,SE,29,https://wttr.in/%E9%95%87%E6%B1%9F?format=j1&lang=zh
+泰州,江苏省,2026-05-17,30,18,Clear,SE,31,https://wttr.in/%E6%B3%B0%E5%B7%9E?format=j1&lang=zh
+泰州,江苏省,2026-05-18,30,19,Clear,SE,31,https://wttr.in/%E6%B3%B0%E5%B7%9E?format=j1&lang=zh
+泰州,江苏省,2026-05-19,19,19,Patchy light drizzle,SE,31,https://wttr.in/%E6%B3%B0%E5%B7%9E?format=j1&lang=zh
+宿迁,江苏省,2026-05-17,31,19,Clear,SE,25,https://wttr.in/%E5%AE%BF%E8%BF%81?format=j1&lang=zh
+宿迁,江苏省,2026-05-18,20,18,Patchy rain nearby,SE,25,https://wttr.in/%E5%AE%BF%E8%BF%81?format=j1&lang=zh
+宿迁,江苏省,2026-05-19,19,18,Light drizzle,SE,25,https://wttr.in/%E5%AE%BF%E8%BF%81?format=j1&lang=zh
+杭州,浙江省,2026-05-17,31,18,Clear,SSE,15,https://wttr.in/%E6%9D%AD%E5%B7%9E?format=j1&lang=zh
+杭州,浙江省,2026-05-18,30,18,Clear,SSE,15,https://wttr.in/%E6%9D%AD%E5%B7%9E?format=j1&lang=zh
+杭州,浙江省,2026-05-19,21,20,Partly Cloudy,SSE,15,https://wttr.in/%E6%9D%AD%E5%B7%9E?format=j1&lang=zh
+宁波,浙江省,2026-05-17,27,17,Mist,SSE,22,https://wttr.in/%E5%AE%81%E6%B3%A2?format=j1&lang=zh
+宁波,浙江省,2026-05-18,27,17,Clear,SSE,22,https://wttr.in/%E5%AE%81%E6%B3%A2?format=j1&lang=zh
+宁波,浙江省,2026-05-19,25,18,Clear,SSE,22,https://wttr.in/%E5%AE%81%E6%B3%A2?format=j1&lang=zh
+温州,浙江省,2026-05-17,26,18,Patchy rain nearby,SE,14,https://wttr.in/%E6%B8%A9%E5%B7%9E?format=j1&lang=zh
+温州,浙江省,2026-05-18,26,19,Patchy rain nearby,SE,14,https://wttr.in/%E6%B8%A9%E5%B7%9E?format=j1&lang=zh
+温州,浙江省,2026-05-19,27,19,Clear,SE,14,https://wttr.in/%E6%B8%A9%E5%B7%9E?format=j1&lang=zh
+嘉兴,浙江省,2026-05-17,28,19,Clear,SE,27,https://wttr.in/%E5%98%89%E5%85%B4?format=j1&lang=zh
+嘉兴,浙江省,2026-05-18,29,18,Clear,SE,27,https://wttr.in/%E5%98%89%E5%85%B4?format=j1&lang=zh
+嘉兴,浙江省,2026-05-19,21,19,Partly Cloudy,SE,27,https://wttr.in/%E5%98%89%E5%85%B4?format=j1&lang=zh
+湖州,浙江省,2026-05-17,29,19,Clear,SE,26,https://wttr.in/%E6%B9%96%E5%B7%9E?format=j1&lang=zh
+湖州,浙江省,2026-05-18,29,19,Clear,SE,26,https://wttr.in/%E6%B9%96%E5%B7%9E?format=j1&lang=zh
+湖州,浙江省,2026-05-19,20,19,Partly Cloudy,SE,26,https://wttr.in/%E6%B9%96%E5%B7%9E?format=j1&lang=zh
+绍兴,浙江省,2026-05-17,30,15,Clear,S,14,https://wttr.in/%E7%BB%8D%E5%85%B4?format=j1&lang=zh
+绍兴,浙江省,2026-05-18,30,14,Clear,S,14,https://wttr.in/%E7%BB%8D%E5%85%B4?format=j1&lang=zh
+绍兴,浙江省,2026-05-19,23,18,Partly Cloudy,S,14,https://wttr.in/%E7%BB%8D%E5%85%B4?format=j1&lang=zh
+金华,浙江省,2026-05-17,29,15,Clear,SE,17,https://wttr.in/%E9%87%91%E5%8D%8E?format=j1&lang=zh
+金华,浙江省,2026-05-18,30,14,Clear,SE,17,https://wttr.in/%E9%87%91%E5%8D%8E?format=j1&lang=zh
+金华,浙江省,2026-05-19,24,18,Partly Cloudy,SE,17,https://wttr.in/%E9%87%91%E5%8D%8E?format=j1&lang=zh
+衢州,浙江省,2026-05-17,29,14,Clear,ENE,8,https://wttr.in/%E8%A1%A2%E5%B7%9E?format=j1&lang=zh
+衢州,浙江省,2026-05-18,28,15,Clear,ENE,8,https://wttr.in/%E8%A1%A2%E5%B7%9E?format=j1&lang=zh
+衢州,浙江省,2026-05-19,25,19,Partly Cloudy,ENE,8,https://wttr.in/%E8%A1%A2%E5%B7%9E?format=j1&lang=zh
+舟山,浙江省,2026-05-17,21,19,Partly Cloudy,SE,23,https://wttr.in/%E8%88%9F%E5%B1%B1?format=j1&lang=zh
+舟山,浙江省,2026-05-18,22,19,Clear,SE,23,https://wttr.in/%E8%88%9F%E5%B1%B1?format=j1&lang=zh
+舟山,浙江省,2026-05-19,21,20,Clear,SE,23,https://wttr.in/%E8%88%9F%E5%B1%B1?format=j1&lang=zh
+台州,浙江省,2026-05-17,25,18,Mist,SE,17,https://wttr.in/%E5%8F%B0%E5%B7%9E?format=j1&lang=zh
+台州,浙江省,2026-05-18,25,17,Patchy rain nearby,SE,17,https://wttr.in/%E5%8F%B0%E5%B7%9E?format=j1&lang=zh
+台州,浙江省,2026-05-19,25,18,Partly Cloudy,SE,17,https://wttr.in/%E5%8F%B0%E5%B7%9E?format=j1&lang=zh
+丽水,浙江省,2026-05-17,23,16,Clear,SSW,13,https://wttr.in/%E4%B8%BD%E6%B0%B4?format=j1&lang=zh
+丽水,浙江省,2026-05-18,22,16,Clear,SSW,13,https://wttr.in/%E4%B8%BD%E6%B0%B4?format=j1&lang=zh
+丽水,浙江省,2026-05-19,22,16,Clear,SSW,13,https://wttr.in/%E4%B8%BD%E6%B0%B4?format=j1&lang=zh
+合肥,安徽省,2026-05-17,31,21,Clear,SSE,23,https://wttr.in/%E5%90%88%E8%82%A5?format=j1&lang=zh
+合肥,安徽省,2026-05-18,25,20,Partly Cloudy,SSE,23,https://wttr.in/%E5%90%88%E8%82%A5?format=j1&lang=zh
+合肥,安徽省,2026-05-19,22,20,Light rain,SSE,23,https://wttr.in/%E5%90%88%E8%82%A5?format=j1&lang=zh
+芜湖,安徽省,2026-05-17,32,20,Clear,SSE,15,https://wttr.in/%E8%8A%9C%E6%B9%96?format=j1&lang=zh
+芜湖,安徽省,2026-05-18,30,20,Clear,SSE,15,https://wttr.in/%E8%8A%9C%E6%B9%96?format=j1&lang=zh
+芜湖,安徽省,2026-05-19,22,21,Light rain,SSE,15,https://wttr.in/%E8%8A%9C%E6%B9%96?format=j1&lang=zh
+蚌埠,安徽省,2026-05-17,33,20,Clear,SSE,21,https://wttr.in/%E8%9A%8C%E5%9F%A0?format=j1&lang=zh
+蚌埠,安徽省,2026-05-18,22,20,Patchy rain nearby,SSE,21,https://wttr.in/%E8%9A%8C%E5%9F%A0?format=j1&lang=zh
+蚌埠,安徽省,2026-05-19,19,18,Light drizzle,SSE,21,https://wttr.in/%E8%9A%8C%E5%9F%A0?format=j1&lang=zh
+淮南,安徽省,2026-05-17,33,22,Clear,SSE,23,https://wttr.in/%E6%B7%AE%E5%8D%97?format=j1&lang=zh
+淮南,安徽省,2026-05-18,23,20,Patchy rain nearby,SSE,23,https://wttr.in/%E6%B7%AE%E5%8D%97?format=j1&lang=zh
+淮南,安徽省,2026-05-19,20,19,Light drizzle,SSE,23,https://wttr.in/%E6%B7%AE%E5%8D%97?format=j1&lang=zh
+马鞍山,安徽省,2026-05-17,32,20,Clear,SE,20,https://wttr.in/%E9%A9%AC%E9%9E%8D%E5%B1%B1?format=j1&lang=zh
+马鞍山,安徽省,2026-05-18,30,20,Clear,SE,20,https://wttr.in/%E9%A9%AC%E9%9E%8D%E5%B1%B1?format=j1&lang=zh
+马鞍山,安徽省,2026-05-19,22,20,Light rain,SE,20,https://wttr.in/%E9%A9%AC%E9%9E%8D%E5%B1%B1?format=j1&lang=zh
+淮北,安徽省,2026-05-17,32,20,Clear,SSE,23,https://wttr.in/%E6%B7%AE%E5%8C%97?format=j1&lang=zh
+淮北,安徽省,2026-05-18,20,19,Patchy light drizzle,SSE,23,https://wttr.in/%E6%B7%AE%E5%8C%97?format=j1&lang=zh
+淮北,安徽省,2026-05-19,19,18,Light drizzle,SSE,23,https://wttr.in/%E6%B7%AE%E5%8C%97?format=j1&lang=zh
+铜陵,安徽省,2026-05-17,31,20,Clear,S,8,https://wttr.in/%E9%93%9C%E9%99%B5?format=j1&lang=zh
+铜陵,安徽省,2026-05-18,28,21,Clear,S,8,https://wttr.in/%E9%93%9C%E9%99%B5?format=j1&lang=zh
+铜陵,安徽省,2026-05-19,22,20,Moderate rain,S,8,https://wttr.in/%E9%93%9C%E9%99%B5?format=j1&lang=zh
+安庆,安徽省,2026-05-17,30,21,Clear,SSW,11,https://wttr.in/%E5%AE%89%E5%BA%86?format=j1&lang=zh
+安庆,安徽省,2026-05-18,26,21,Partly Cloudy,SSW,11,https://wttr.in/%E5%AE%89%E5%BA%86?format=j1&lang=zh
+安庆,安徽省,2026-05-19,22,21,Light rain,SSW,11,https://wttr.in/%E5%AE%89%E5%BA%86?format=j1&lang=zh
+黄山,安徽省,2026-05-17,27,16,Clear,SSE,8,https://wttr.in/%E9%BB%84%E5%B1%B1?format=j1&lang=zh
+黄山,安徽省,2026-05-18,27,17,Partly Cloudy,SSE,8,https://wttr.in/%E9%BB%84%E5%B1%B1?format=j1&lang=zh
+黄山,安徽省,2026-05-19,21,19,Light drizzle,SSE,8,https://wttr.in/%E9%BB%84%E5%B1%B1?format=j1&lang=zh
+滁州,安徽省,2026-05-17,32,19,Clear,SSE,23,https://wttr.in/%E6%BB%81%E5%B7%9E?format=j1&lang=zh
+滁州,安徽省,2026-05-18,27,19,Clear,SSE,23,https://wttr.in/%E6%BB%81%E5%B7%9E?format=j1&lang=zh
+滁州,安徽省,2026-05-19,21,19,Light rain,SSE,23,https://wttr.in/%E6%BB%81%E5%B7%9E?format=j1&lang=zh
+阜阳,安徽省,2026-05-17,32,21,Light rain shower,SSE,13,https://wttr.in/%E9%98%9C%E9%98%B3?format=j1&lang=zh
+阜阳,安徽省,2026-05-18,22,20,Light rain shower,SSE,13,https://wttr.in/%E9%98%9C%E9%98%B3?format=j1&lang=zh
+阜阳,安徽省,2026-05-19,21,19,Mist,SSE,13,https://wttr.in/%E9%98%9C%E9%98%B3?format=j1&lang=zh
+宿州,安徽省,2026-05-17,32,20,Clear,SE,21,https://wttr.in/%E5%AE%BF%E5%B7%9E?format=j1&lang=zh
+宿州,安徽省,2026-05-18,20,19,Patchy light drizzle,SE,21,https://wttr.in/%E5%AE%BF%E5%B7%9E?format=j1&lang=zh
+宿州,安徽省,2026-05-19,20,17,Light drizzle,SE,21,https://wttr.in/%E5%AE%BF%E5%B7%9E?format=j1&lang=zh
+六安,安徽省,2026-05-17,31,22,Clear,SSE,17,https://wttr.in/%E5%85%AD%E5%AE%89?format=j1&lang=zh
+六安,安徽省,2026-05-18,24,20,Patchy rain nearby,SSE,17,https://wttr.in/%E5%85%AD%E5%AE%89?format=j1&lang=zh
+六安,安徽省,2026-05-19,21,19,Moderate rain,SSE,17,https://wttr.in/%E5%85%AD%E5%AE%89?format=j1&lang=zh
+亳州,安徽省,2026-05-17,33,21,Partly Cloudy,SE,19,https://wttr.in/%E4%BA%B3%E5%B7%9E?format=j1&lang=zh
+亳州,安徽省,2026-05-18,22,19,Moderate rain,SE,19,https://wttr.in/%E4%BA%B3%E5%B7%9E?format=j1&lang=zh
+亳州,安徽省,2026-05-19,20,19,Light drizzle,SE,19,https://wttr.in/%E4%BA%B3%E5%B7%9E?format=j1&lang=zh
+池州,安徽省,2026-05-17,30,19,Clear,WSW,9,https://wttr.in/%E6%B1%A0%E5%B7%9E?format=j1&lang=zh
+池州,安徽省,2026-05-18,27,21,Partly Cloudy,WSW,9,https://wttr.in/%E6%B1%A0%E5%B7%9E?format=j1&lang=zh
+池州,安徽省,2026-05-19,22,21,Moderate rain,WSW,9,https://wttr.in/%E6%B1%A0%E5%B7%9E?format=j1&lang=zh
+宣城,安徽省,2026-05-17,32,17,Clear,SE,12,https://wttr.in/%E5%AE%A3%E5%9F%8E?format=j1&lang=zh
+宣城,安徽省,2026-05-18,31,18,Clear,SE,12,https://wttr.in/%E5%AE%A3%E5%9F%8E?format=j1&lang=zh
+宣城,安徽省,2026-05-19,21,20,Light drizzle,SE,12,https://wttr.in/%E5%AE%A3%E5%9F%8E?format=j1&lang=zh
+福州,福建省,2026-05-17,26,17,Patchy rain nearby,ENE,18,https://wttr.in/%E7%A6%8F%E5%B7%9E?format=j1&lang=zh
+福州,福建省,2026-05-18,27,16,Patchy rain nearby,ENE,18,https://wttr.in/%E7%A6%8F%E5%B7%9E?format=j1&lang=zh
+福州,福建省,2026-05-19,31,16,Clear,ENE,18,https://wttr.in/%E7%A6%8F%E5%B7%9E?format=j1&lang=zh
+厦门,福建省,2026-05-17,26,22,Partly Cloudy,ENE,29,https://wttr.in/%E5%8E%A6%E9%97%A8?format=j1&lang=zh
+厦门,福建省,2026-05-18,26,22,Clear,ENE,29,https://wttr.in/%E5%8E%A6%E9%97%A8?format=j1&lang=zh
+厦门,福建省,2026-05-19,25,22,Clear,ENE,29,https://wttr.in/%E5%8E%A6%E9%97%A8?format=j1&lang=zh
+莆田,福建省,2026-05-17,28,19,Partly Cloudy,NE,21,https://wttr.in/%E8%8E%86%E7%94%B0?format=j1&lang=zh
+莆田,福建省,2026-05-18,28,18,Clear,NE,21,https://wttr.in/%E8%8E%86%E7%94%B0?format=j1&lang=zh
+莆田,福建省,2026-05-19,29,19,Partly Cloudy,NE,21,https://wttr.in/%E8%8E%86%E7%94%B0?format=j1&lang=zh
+三明,福建省,2026-05-17,28,15,Partly Cloudy,ESE,9,https://wttr.in/%E4%B8%89%E6%98%8E?format=j1&lang=zh
+三明,福建省,2026-05-18,31,14,Partly Cloudy,ESE,9,https://wttr.in/%E4%B8%89%E6%98%8E?format=j1&lang=zh
+三明,福建省,2026-05-19,30,17,Partly Cloudy,ESE,9,https://wttr.in/%E4%B8%89%E6%98%8E?format=j1&lang=zh
+泉州,福建省,2026-05-17,28,21,Partly Cloudy,NE,30,https://wttr.in/%E6%B3%89%E5%B7%9E?format=j1&lang=zh
+泉州,福建省,2026-05-18,28,20,Clear,NE,30,https://wttr.in/%E6%B3%89%E5%B7%9E?format=j1&lang=zh
+泉州,福建省,2026-05-19,29,21,Clear,NE,30,https://wttr.in/%E6%B3%89%E5%B7%9E?format=j1&lang=zh
+漳州,福建省,2026-05-17,28,20,Partly Cloudy,ENE,9,https://wttr.in/%E6%BC%B3%E5%B7%9E?format=j1&lang=zh
+漳州,福建省,2026-05-18,29,19,Partly Cloudy,ENE,9,https://wttr.in/%E6%BC%B3%E5%B7%9E?format=j1&lang=zh
+漳州,福建省,2026-05-19,31,19,Partly Cloudy,ENE,9,https://wttr.in/%E6%BC%B3%E5%B7%9E?format=j1&lang=zh
+南平,福建省,2026-05-17,27,16,Clear,SE,12,https://wttr.in/%E5%8D%97%E5%B9%B3?format=j1&lang=zh
+南平,福建省,2026-05-18,28,15,Clear,SE,12,https://wttr.in/%E5%8D%97%E5%B9%B3?format=j1&lang=zh
+南平,福建省,2026-05-19,29,18,Partly Cloudy,SE,12,https://wttr.in/%E5%8D%97%E5%B9%B3?format=j1&lang=zh
+龙岩,福建省,2026-05-17,26,15,Partly Cloudy,S,5,https://wttr.in/%E9%BE%99%E5%B2%A9?format=j1&lang=zh
+龙岩,福建省,2026-05-18,28,14,Mist,S,5,https://wttr.in/%E9%BE%99%E5%B2%A9?format=j1&lang=zh
+龙岩,福建省,2026-05-19,28,15,Mist,S,5,https://wttr.in/%E9%BE%99%E5%B2%A9?format=j1&lang=zh
+宁德,福建省,2026-05-17,25,15,Patchy rain nearby,ESE,10,https://wttr.in/%E5%AE%81%E5%BE%B7?format=j1&lang=zh
+宁德,福建省,2026-05-18,25,16,Patchy rain nearby,ESE,10,https://wttr.in/%E5%AE%81%E5%BE%B7?format=j1&lang=zh
+宁德,福建省,2026-05-19,27,16,Clear,ESE,10,https://wttr.in/%E5%AE%81%E5%BE%B7?format=j1&lang=zh
+南昌,江西省,2026-05-17,27,22,Partly Cloudy,SE,14,https://wttr.in/%E5%8D%97%E6%98%8C?format=j1&lang=zh
+南昌,江西省,2026-05-18,29,22,Partly Cloudy,SE,14,https://wttr.in/%E5%8D%97%E6%98%8C?format=j1&lang=zh
+南昌,江西省,2026-05-19,28,23,Light rain shower,SE,14,https://wttr.in/%E5%8D%97%E6%98%8C?format=j1&lang=zh
+景德镇,江西省,2026-05-17,29,18,Clear,SSE,8,https://wttr.in/%E6%99%AF%E5%BE%B7%E9%95%87?format=j1&lang=zh
+景德镇,江西省,2026-05-18,27,19,Partly Cloudy,SSE,8,https://wttr.in/%E6%99%AF%E5%BE%B7%E9%95%87?format=j1&lang=zh
+景德镇,江西省,2026-05-19,23,20,Light rain shower,SSE,8,https://wttr.in/%E6%99%AF%E5%BE%B7%E9%95%87?format=j1&lang=zh
+萍乡,江西省,2026-05-17,30,20,Light rain shower,SE,12,https://wttr.in/%E8%90%8D%E4%B9%A1?format=j1&lang=zh
+萍乡,江西省,2026-05-18,28,20,Partly Cloudy,SE,12,https://wttr.in/%E8%90%8D%E4%B9%A1?format=j1&lang=zh
+萍乡,江西省,2026-05-19,23,21,Light rain shower,SE,12,https://wttr.in/%E8%90%8D%E4%B9%A1?format=j1&lang=zh
+九江,江西省,2026-05-17,27,22,Cloudy,SE,20,https://wttr.in/%E4%B9%9D%E6%B1%9F?format=j1&lang=zh
+九江,江西省,2026-05-18,24,21,Partly Cloudy,SE,20,https://wttr.in/%E4%B9%9D%E6%B1%9F?format=j1&lang=zh
+九江,江西省,2026-05-19,23,20,Light rain shower,SE,20,https://wttr.in/%E4%B9%9D%E6%B1%9F?format=j1&lang=zh
+新余,江西省,2026-05-17,28,21,Partly Cloudy,SE,16,https://wttr.in/%E6%96%B0%E4%BD%99?format=j1&lang=zh
+新余,江西省,2026-05-18,29,21,Partly Cloudy,SE,16,https://wttr.in/%E6%96%B0%E4%BD%99?format=j1&lang=zh
+新余,江西省,2026-05-19,28,22,Light rain shower,SE,16,https://wttr.in/%E6%96%B0%E4%BD%99?format=j1&lang=zh
+鹰潭,江西省,2026-05-17,28,20,Partly Cloudy,E,4,https://wttr.in/%E9%B9%B0%E6%BD%AD?format=j1&lang=zh
+鹰潭,江西省,2026-05-18,30,20,Clear,E,4,https://wttr.in/%E9%B9%B0%E6%BD%AD?format=j1&lang=zh
+鹰潭,江西省,2026-05-19,29,22,Patchy rain nearby,E,4,https://wttr.in/%E9%B9%B0%E6%BD%AD?format=j1&lang=zh
+赣州,江西省,2026-05-17,27,20,Mist,SSE,13,https://wttr.in/%E8%B5%A3%E5%B7%9E?format=j1&lang=zh
+赣州,江西省,2026-05-18,30,20,Cloudy,SSE,13,https://wttr.in/%E8%B5%A3%E5%B7%9E?format=j1&lang=zh
+赣州,江西省,2026-05-19,30,22,Partly Cloudy,SSE,13,https://wttr.in/%E8%B5%A3%E5%B7%9E?format=j1&lang=zh
+吉安,江西省,2026-05-17,29,21,Partly Cloudy,SSE,19,https://wttr.in/%E5%90%89%E5%AE%89?format=j1&lang=zh
+吉安,江西省,2026-05-18,31,22,Partly Cloudy,SSE,19,https://wttr.in/%E5%90%89%E5%AE%89?format=j1&lang=zh
+吉安,江西省,2026-05-19,30,23,Light rain shower,SSE,19,https://wttr.in/%E5%90%89%E5%AE%89?format=j1&lang=zh
+宜春,江西省,2026-05-17,29,20,Patchy rain nearby,SE,14,https://wttr.in/%E5%AE%9C%E6%98%A5?format=j1&lang=zh
+宜春,江西省,2026-05-18,29,20,Partly Cloudy,SE,14,https://wttr.in/%E5%AE%9C%E6%98%A5?format=j1&lang=zh
+宜春,江西省,2026-05-19,25,21,Light rain shower,SE,14,https://wttr.in/%E5%AE%9C%E6%98%A5?format=j1&lang=zh
+抚州,江西省,2026-05-17,25,20,Partly Cloudy,SSW,4,https://wttr.in/%E6%8A%9A%E5%B7%9E?format=j1&lang=zh
+抚州,江西省,2026-05-18,31,21,Clear,SSW,4,https://wttr.in/%E6%8A%9A%E5%B7%9E?format=j1&lang=zh
+抚州,江西省,2026-05-19,29,22,Patchy rain nearby,SSW,4,https://wttr.in/%E6%8A%9A%E5%B7%9E?format=j1&lang=zh
+上饶,江西省,2026-05-17,29,17,Clear,ENE,11,https://wttr.in/%E4%B8%8A%E9%A5%B6?format=j1&lang=zh
+上饶,江西省,2026-05-18,28,17,Clear,ENE,11,https://wttr.in/%E4%B8%8A%E9%A5%B6?format=j1&lang=zh
+上饶,江西省,2026-05-19,26,21,Partly Cloudy,ENE,11,https://wttr.in/%E4%B8%8A%E9%A5%B6?format=j1&lang=zh
+济南,山东省,2026-05-17,31,22,Partly Cloudy,S,8,https://wttr.in/%E6%B5%8E%E5%8D%97?format=j1&lang=zh
+济南,山东省,2026-05-18,20,19,Partly Cloudy,S,8,https://wttr.in/%E6%B5%8E%E5%8D%97?format=j1&lang=zh
+济南,山东省,2026-05-19,26,19,Patchy rain nearby,S,8,https://wttr.in/%E6%B5%8E%E5%8D%97?format=j1&lang=zh
+青岛,山东省,2026-05-17,25,16,Clear,SSE,22,https://wttr.in/%E9%9D%92%E5%B2%9B?format=j1&lang=zh
+青岛,山东省,2026-05-18,22,16,Clear,SSE,22,https://wttr.in/%E9%9D%92%E5%B2%9B?format=j1&lang=zh
+青岛,山东省,2026-05-19,20,16,Light drizzle,SSE,22,https://wttr.in/%E9%9D%92%E5%B2%9B?format=j1&lang=zh
+淄博,山东省,2026-05-17,30,18,Clear,SSE,20,https://wttr.in/%E6%B7%84%E5%8D%9A?format=j1&lang=zh
+淄博,山东省,2026-05-18,19,18,Cloudy,SSE,20,https://wttr.in/%E6%B7%84%E5%8D%9A?format=j1&lang=zh
+淄博,山东省,2026-05-19,23,17,Patchy rain nearby,SSE,20,https://wttr.in/%E6%B7%84%E5%8D%9A?format=j1&lang=zh
+东营,山东省,2026-05-17,32,19,Partly Cloudy,SSE,17,https://wttr.in/%E4%B8%9C%E8%90%A5?format=j1&lang=zh
+东营,山东省,2026-05-18,19,18,Partly Cloudy,SSE,17,https://wttr.in/%E4%B8%9C%E8%90%A5?format=j1&lang=zh
+东营,山东省,2026-05-19,25,18,Patchy rain nearby,SSE,17,https://wttr.in/%E4%B8%9C%E8%90%A5?format=j1&lang=zh
+枣庄,山东省,2026-05-17,31,18,Clear,SE,25,https://wttr.in/%E6%9E%A3%E5%BA%84?format=j1&lang=zh
+枣庄,山东省,2026-05-18,19,18,Partly Cloudy,SE,25,https://wttr.in/%E6%9E%A3%E5%BA%84?format=j1&lang=zh
+枣庄,山东省,2026-05-19,20,16,Light drizzle,SE,25,https://wttr.in/%E6%9E%A3%E5%BA%84?format=j1&lang=zh
+烟台,山东省,2026-05-17,24,15,Clear,S,28,https://wttr.in/%E7%83%9F%E5%8F%B0?format=j1&lang=zh
+烟台,山东省,2026-05-18,21,16,Clear,S,28,https://wttr.in/%E7%83%9F%E5%8F%B0?format=j1&lang=zh
+烟台,山东省,2026-05-19,21,16,Cloudy,S,28,https://wttr.in/%E7%83%9F%E5%8F%B0?format=j1&lang=zh
+潍坊,山东省,2026-05-17,30,17,Clear,SSE,26,https://wttr.in/%E6%BD%8D%E5%9D%8A?format=j1&lang=zh
+潍坊,山东省,2026-05-18,19,17,Clear,SSE,26,https://wttr.in/%E6%BD%8D%E5%9D%8A?format=j1&lang=zh
+潍坊,山东省,2026-05-19,22,17,Overcast,SSE,26,https://wttr.in/%E6%BD%8D%E5%9D%8A?format=j1&lang=zh
+济宁,山东省,2026-05-17,32,15,Clear,SE,8,https://wttr.in/%E6%B5%8E%E5%AE%81?format=j1&lang=zh
+济宁,山东省,2026-05-18,31,19,Partly Cloudy,SE,8,https://wttr.in/%E6%B5%8E%E5%AE%81?format=j1&lang=zh
+济宁,山东省,2026-05-19,28,16,Clear,SE,8,https://wttr.in/%E6%B5%8E%E5%AE%81?format=j1&lang=zh
+泰安,山东省,2026-05-17,30,18,Partly Cloudy,SSE,21,https://wttr.in/%E6%B3%B0%E5%AE%89?format=j1&lang=zh
+泰安,山东省,2026-05-18,19,18,Partly Cloudy,SSE,21,https://wttr.in/%E6%B3%B0%E5%AE%89?format=j1&lang=zh
+泰安,山东省,2026-05-19,24,17,Patchy rain nearby,SSE,21,https://wttr.in/%E6%B3%B0%E5%AE%89?format=j1&lang=zh
+威海,山东省,2026-05-17,21,14,Clear,S,28,https://wttr.in/%E5%A8%81%E6%B5%B7?format=j1&lang=zh
+威海,山东省,2026-05-18,21,15,Clear,S,28,https://wttr.in/%E5%A8%81%E6%B5%B7?format=j1&lang=zh
+威海,山东省,2026-05-19,19,15,Clear,S,28,https://wttr.in/%E5%A8%81%E6%B5%B7?format=j1&lang=zh
+日照,山东省,2026-05-17,19,15,Mist,ESE,23,https://wttr.in/%E6%97%A5%E7%85%A7?format=j1&lang=zh
+日照,山东省,2026-05-18,19,16,Clear,ESE,23,https://wttr.in/%E6%97%A5%E7%85%A7?format=j1&lang=zh
+日照,山东省,2026-05-19,17,16,Light rain,ESE,23,https://wttr.in/%E6%97%A5%E7%85%A7?format=j1&lang=zh
+临沂,山东省,2026-05-17,31,17,Clear,SSE,24,https://wttr.in/%E4%B8%B4%E6%B2%82?format=j1&lang=zh
+临沂,山东省,2026-05-18,20,17,Partly Cloudy,SSE,24,https://wttr.in/%E4%B8%B4%E6%B2%82?format=j1&lang=zh
+临沂,山东省,2026-05-19,19,16,Light rain,SSE,24,https://wttr.in/%E4%B8%B4%E6%B2%82?format=j1&lang=zh
+德州,山东省,2026-05-17,25,19,Patchy rain nearby,SSE,7,https://wttr.in/%E5%BE%B7%E5%B7%9E?format=j1&lang=zh
+德州,山东省,2026-05-18,24,17,Light rain,SSE,7,https://wttr.in/%E5%BE%B7%E5%B7%9E?format=j1&lang=zh
+德州,山东省,2026-05-19,24,17,Partly Cloudy,SSE,7,https://wttr.in/%E5%BE%B7%E5%B7%9E?format=j1&lang=zh
+聊城,山东省,2026-05-17,31,19,Patchy rain nearby,SSE,16,https://wttr.in/%E8%81%8A%E5%9F%8E?format=j1&lang=zh
+聊城,山东省,2026-05-18,22,18,Patchy rain nearby,SSE,16,https://wttr.in/%E8%81%8A%E5%9F%8E?format=j1&lang=zh
+聊城,山东省,2026-05-19,23,17,Cloudy,SSE,16,https://wttr.in/%E8%81%8A%E5%9F%8E?format=j1&lang=zh
+滨州,山东省,2026-05-17,31,20,Clear,S,10,https://wttr.in/%E6%BB%A8%E5%B7%9E?format=j1&lang=zh
+滨州,山东省,2026-05-18,19,18,Cloudy,S,10,https://wttr.in/%E6%BB%A8%E5%B7%9E?format=j1&lang=zh
+滨州,山东省,2026-05-19,25,18,Light drizzle,S,10,https://wttr.in/%E6%BB%A8%E5%B7%9E?format=j1&lang=zh
+菏泽,山东省,2026-05-17,31,21,Partly Cloudy,SSE,18,https://wttr.in/%E8%8F%8F%E6%B3%BD?format=j1&lang=zh
+菏泽,山东省,2026-05-18,20,18,Moderate rain,SSE,18,https://wttr.in/%E8%8F%8F%E6%B3%BD?format=j1&lang=zh
+菏泽,山东省,2026-05-19,22,18,Mist,SSE,18,https://wttr.in/%E8%8F%8F%E6%B3%BD?format=j1&lang=zh
+郑州,河南省,2026-05-17,24,20,Light rain shower,ESE,6,https://wttr.in/%E9%83%91%E5%B7%9E?format=j1&lang=zh
+郑州,河南省,2026-05-18,26,19,Heavy rain,ESE,6,https://wttr.in/%E9%83%91%E5%B7%9E?format=j1&lang=zh
+郑州,河南省,2026-05-19,24,19,Clear,ESE,6,https://wttr.in/%E9%83%91%E5%B7%9E?format=j1&lang=zh
+开封,河南省,2026-05-17,28,19,Patchy rain nearby,S,10,https://wttr.in/%E5%BC%80%E5%B0%81?format=j1&lang=zh
+开封,河南省,2026-05-18,24,18,Moderate rain,S,10,https://wttr.in/%E5%BC%80%E5%B0%81?format=j1&lang=zh
+开封,河南省,2026-05-19,23,18,Partly Cloudy,S,10,https://wttr.in/%E5%BC%80%E5%B0%81?format=j1&lang=zh
+洛阳,河南省,2026-05-17,21,20,Light drizzle,ENE,17,https://wttr.in/%E6%B4%9B%E9%98%B3?format=j1&lang=zh
+洛阳,河南省,2026-05-18,24,19,Light rain,ENE,17,https://wttr.in/%E6%B4%9B%E9%98%B3?format=j1&lang=zh
+洛阳,河南省,2026-05-19,27,18,Overcast,ENE,17,https://wttr.in/%E6%B4%9B%E9%98%B3?format=j1&lang=zh
+平顶山,河南省,2026-05-17,27,21,Patchy rain nearby,SSE,13,https://wttr.in/%E5%B9%B3%E9%A1%B6%E5%B1%B1?format=j1&lang=zh
+平顶山,河南省,2026-05-18,24,19,Light rain shower,SSE,13,https://wttr.in/%E5%B9%B3%E9%A1%B6%E5%B1%B1?format=j1&lang=zh
+平顶山,河南省,2026-05-19,25,20,Cloudy,SSE,13,https://wttr.in/%E5%B9%B3%E9%A1%B6%E5%B1%B1?format=j1&lang=zh
+安阳,河南省,2026-05-17,20,18,Patchy rain nearby,NNW,4,https://wttr.in/%E5%AE%89%E9%98%B3?format=j1&lang=zh
+安阳,河南省,2026-05-18,25,17,Moderate rain,NNW,4,https://wttr.in/%E5%AE%89%E9%98%B3?format=j1&lang=zh
+安阳,河南省,2026-05-19,22,18,Clear,NNW,4,https://wttr.in/%E5%AE%89%E9%98%B3?format=j1&lang=zh
+鹤壁,河南省,2026-05-17,20,18,Light drizzle,NNW,5,https://wttr.in/%E9%B9%A4%E5%A3%81?format=j1&lang=zh
+鹤壁,河南省,2026-05-18,25,17,Moderate rain,NNW,5,https://wttr.in/%E9%B9%A4%E5%A3%81?format=j1&lang=zh
+鹤壁,河南省,2026-05-19,22,17,Clear,NNW,5,https://wttr.in/%E9%B9%A4%E5%A3%81?format=j1&lang=zh
+新乡,河南省,2026-05-17,21,19,Light rain shower,N,10,https://wttr.in/%E6%96%B0%E4%B9%A1?format=j1&lang=zh
+新乡,河南省,2026-05-18,26,19,Moderate rain,N,10,https://wttr.in/%E6%96%B0%E4%B9%A1?format=j1&lang=zh
+新乡,河南省,2026-05-19,24,19,Cloudy,N,10,https://wttr.in/%E6%96%B0%E4%B9%A1?format=j1&lang=zh
+焦作,河南省,2026-05-17,20,19,Light rain shower,NE,16,https://wttr.in/%E7%84%A6%E4%BD%9C?format=j1&lang=zh
+焦作,河南省,2026-05-18,25,19,Light rain shower,NE,16,https://wttr.in/%E7%84%A6%E4%BD%9C?format=j1&lang=zh
+焦作,河南省,2026-05-19,27,18,Cloudy,NE,16,https://wttr.in/%E7%84%A6%E4%BD%9C?format=j1&lang=zh
+濮阳,河南省,2026-05-17,29,18,Partly Cloudy,SW,8,https://wttr.in/%E6%BF%AE%E9%98%B3?format=j1&lang=zh
+濮阳,河南省,2026-05-18,24,18,Moderate rain,SW,8,https://wttr.in/%E6%BF%AE%E9%98%B3?format=j1&lang=zh
+濮阳,河南省,2026-05-19,21,17,Cloudy,SW,8,https://wttr.in/%E6%BF%AE%E9%98%B3?format=j1&lang=zh
+许昌,河南省,2026-05-17,28,21,Light rain shower,SSE,22,https://wttr.in/%E8%AE%B8%E6%98%8C?format=j1&lang=zh
+许昌,河南省,2026-05-18,25,19,Light rain shower,SSE,22,https://wttr.in/%E8%AE%B8%E6%98%8C?format=j1&lang=zh
+许昌,河南省,2026-05-19,24,19,Partly Cloudy,SSE,22,https://wttr.in/%E8%AE%B8%E6%98%8C?format=j1&lang=zh
+漯河,河南省,2026-05-17,29,21,Light rain shower,SSE,22,https://wttr.in/%E6%BC%AF%E6%B2%B3?format=j1&lang=zh
+漯河,河南省,2026-05-18,23,19,Light rain shower,SSE,22,https://wttr.in/%E6%BC%AF%E6%B2%B3?format=j1&lang=zh
+漯河,河南省,2026-05-19,21,19,Overcast,SSE,22,https://wttr.in/%E6%BC%AF%E6%B2%B3?format=j1&lang=zh
+三门峡,河南省,2026-05-17,20,18,Mist,ESE,7,https://wttr.in/%E4%B8%89%E9%97%A8%E5%B3%A1?format=j1&lang=zh
+三门峡,河南省,2026-05-18,25,17,Light drizzle,ESE,7,https://wttr.in/%E4%B8%89%E9%97%A8%E5%B3%A1?format=j1&lang=zh
+三门峡,河南省,2026-05-19,26,16,Overcast,ESE,7,https://wttr.in/%E4%B8%89%E9%97%A8%E5%B3%A1?format=j1&lang=zh
+南阳,河南省,2026-05-17,23,21,Light rain shower,S,11,https://wttr.in/%E5%8D%97%E9%98%B3?format=j1&lang=zh
+南阳,河南省,2026-05-18,23,20,Heavy rain,S,11,https://wttr.in/%E5%8D%97%E9%98%B3?format=j1&lang=zh
+南阳,河南省,2026-05-19,25,19,Patchy rain nearby,S,11,https://wttr.in/%E5%8D%97%E9%98%B3?format=j1&lang=zh
+商丘,河南省,2026-05-17,32,22,Partly Cloudy,SE,21,https://wttr.in/%E5%95%86%E4%B8%98?format=j1&lang=zh
+商丘,河南省,2026-05-18,22,19,Light rain shower,SE,21,https://wttr.in/%E5%95%86%E4%B8%98?format=j1&lang=zh
+商丘,河南省,2026-05-19,22,19,Fog,SE,21,https://wttr.in/%E5%95%86%E4%B8%98?format=j1&lang=zh
+信阳,河南省,2026-05-17,25,21,Patchy light drizzle,SSE,17,https://wttr.in/%E4%BF%A1%E9%98%B3?format=j1&lang=zh
+信阳,河南省,2026-05-18,21,19,Light rain shower,SSE,17,https://wttr.in/%E4%BF%A1%E9%98%B3?format=j1&lang=zh
+信阳,河南省,2026-05-19,20,18,Mist,SSE,17,https://wttr.in/%E4%BF%A1%E9%98%B3?format=j1&lang=zh
+周口,河南省,2026-05-17,29,21,Light rain shower,S,13,https://wttr.in/%E5%91%A8%E5%8F%A3?format=j1&lang=zh
+周口,河南省,2026-05-18,21,19,Light rain shower,S,13,https://wttr.in/%E5%91%A8%E5%8F%A3?format=j1&lang=zh
+周口,河南省,2026-05-19,20,19,Overcast,S,13,https://wttr.in/%E5%91%A8%E5%8F%A3?format=j1&lang=zh
+驻马店,河南省,2026-05-17,27,22,Patchy rain nearby,SSE,24,https://wttr.in/%E9%A9%BB%E9%A9%AC%E5%BA%97?format=j1&lang=zh
+驻马店,河南省,2026-05-18,20,19,Light rain shower,SSE,24,https://wttr.in/%E9%A9%BB%E9%A9%AC%E5%BA%97?format=j1&lang=zh
+驻马店,河南省,2026-05-19,19,18,Patchy rain nearby,SSE,24,https://wttr.in/%E9%A9%BB%E9%A9%AC%E5%BA%97?format=j1&lang=zh
+武汉,湖北省,2026-05-17,28,24,Partly Cloudy,SE,21,https://wttr.in/%E6%AD%A6%E6%B1%89?format=j1&lang=zh
+武汉,湖北省,2026-05-18,22,21,Patchy rain nearby,SE,21,https://wttr.in/%E6%AD%A6%E6%B1%89?format=j1&lang=zh
+武汉,湖北省,2026-05-19,21,20,Light drizzle,SE,21,https://wttr.in/%E6%AD%A6%E6%B1%89?format=j1&lang=zh
+济源,河南省,2026-05-17,21,20,Light rain shower,ENE,21,https://wttr.in/%E6%B5%8E%E6%BA%90?format=j1&lang=zh
+济源,河南省,2026-05-18,25,18,Light rain shower,ENE,21,https://wttr.in/%E6%B5%8E%E6%BA%90?format=j1&lang=zh
+济源,河南省,2026-05-19,27,18,Overcast,ENE,21,https://wttr.in/%E6%B5%8E%E6%BA%90?format=j1&lang=zh
+黄石,湖北省,2026-05-17,31,21,Partly Cloudy,SSE,14,https://wttr.in/%E9%BB%84%E7%9F%B3?format=j1&lang=zh
+黄石,湖北省,2026-05-18,29,22,Cloudy,SSE,14,https://wttr.in/%E9%BB%84%E7%9F%B3?format=j1&lang=zh
+黄石,湖北省,2026-05-19,29,22,Overcast,SSE,14,https://wttr.in/%E9%BB%84%E7%9F%B3?format=j1&lang=zh
+十堰,湖北省,2026-05-17,20,19,Light drizzle,NNW,4,https://wttr.in/%E5%8D%81%E5%A0%B0?format=j1&lang=zh
+十堰,湖北省,2026-05-18,20,17,Fog,NNW,4,https://wttr.in/%E5%8D%81%E5%A0%B0?format=j1&lang=zh
+十堰,湖北省,2026-05-19,23,15,Mist,NNW,4,https://wttr.in/%E5%8D%81%E5%A0%B0?format=j1&lang=zh
+宜昌,湖北省,2026-05-17,23,22,Moderate or heavy rain shower,E,4,https://wttr.in/%E5%AE%9C%E6%98%8C?format=j1&lang=zh
+宜昌,湖北省,2026-05-18,22,19,Light rain shower,E,4,https://wttr.in/%E5%AE%9C%E6%98%8C?format=j1&lang=zh
+宜昌,湖北省,2026-05-19,24,19,Light drizzle,E,4,https://wttr.in/%E5%AE%9C%E6%98%8C?format=j1&lang=zh
+襄阳,湖北省,2026-05-17,24,22,Light rain shower,SSE,18,https://wttr.in/%E8%A5%84%E9%98%B3?format=j1&lang=zh
+襄阳,湖北省,2026-05-18,22,19,Moderate or heavy rain shower,SSE,18,https://wttr.in/%E8%A5%84%E9%98%B3?format=j1&lang=zh
+襄阳,湖北省,2026-05-19,22,19,Light rain,SSE,18,https://wttr.in/%E8%A5%84%E9%98%B3?format=j1&lang=zh
+鄂州,湖北省,2026-05-17,27,23,Partly Cloudy,ESE,21,https://wttr.in/%E9%84%82%E5%B7%9E?format=j1&lang=zh
+鄂州,湖北省,2026-05-18,22,21,Partly Cloudy,ESE,21,https://wttr.in/%E9%84%82%E5%B7%9E?format=j1&lang=zh
+鄂州,湖北省,2026-05-19,22,20,Moderate rain,ESE,21,https://wttr.in/%E9%84%82%E5%B7%9E?format=j1&lang=zh
+孝感,湖北省,2026-05-17,27,21,Light rain shower,SE,19,https://wttr.in/%E5%AD%9D%E6%84%9F?format=j1&lang=zh
+孝感,湖北省,2026-05-18,22,19,Light rain,SE,19,https://wttr.in/%E5%AD%9D%E6%84%9F?format=j1&lang=zh
+孝感,湖北省,2026-05-19,22,19,Patchy rain nearby,SE,19,https://wttr.in/%E5%AD%9D%E6%84%9F?format=j1&lang=zh
+荆州,湖北省,2026-05-17,26,23,Light rain shower,S,13,https://wttr.in/%E8%8D%86%E5%B7%9E?format=j1&lang=zh
+荆州,湖北省,2026-05-18,22,20,Heavy rain,S,13,https://wttr.in/%E8%8D%86%E5%B7%9E?format=j1&lang=zh
+荆州,湖北省,2026-05-19,22,19,Patchy rain nearby,S,13,https://wttr.in/%E8%8D%86%E5%B7%9E?format=j1&lang=zh
+荆门,湖北省,2026-05-17,24,22,Light rain shower,SE,17,https://wttr.in/%E8%8D%86%E9%97%A8?format=j1&lang=zh
+荆门,湖北省,2026-05-18,22,19,Heavy rain,SE,17,https://wttr.in/%E8%8D%86%E9%97%A8?format=j1&lang=zh
+荆门,湖北省,2026-05-19,23,19,Light drizzle,SE,17,https://wttr.in/%E8%8D%86%E9%97%A8?format=j1&lang=zh
+黄冈,湖北省,2026-05-17,27,23,Partly Cloudy,SE,24,https://wttr.in/%E9%BB%84%E5%86%88?format=j1&lang=zh
+黄冈,湖北省,2026-05-18,22,21,Partly Cloudy,SE,24,https://wttr.in/%E9%BB%84%E5%86%88?format=j1&lang=zh
+黄冈,湖北省,2026-05-19,22,20,Moderate rain,SE,24,https://wttr.in/%E9%BB%84%E5%86%88?format=j1&lang=zh
+咸宁,湖北省,2026-05-17,29,22,Patchy rain nearby,SE,16,https://wttr.in/%E5%92%B8%E5%AE%81?format=j1&lang=zh
+咸宁,湖北省,2026-05-18,24,21,Partly Cloudy,SE,16,https://wttr.in/%E5%92%B8%E5%AE%81?format=j1&lang=zh
+咸宁,湖北省,2026-05-19,21,20,Light rain,SE,16,https://wttr.in/%E5%92%B8%E5%AE%81?format=j1&lang=zh
+随州,湖北省,2026-05-17,24,21,Patchy rain nearby,SE,17,https://wttr.in/%E9%9A%8F%E5%B7%9E?format=j1&lang=zh
+随州,湖北省,2026-05-18,21,19,Light rain shower,SE,17,https://wttr.in/%E9%9A%8F%E5%B7%9E?format=j1&lang=zh
+随州,湖北省,2026-05-19,21,19,Light drizzle,SE,17,https://wttr.in/%E9%9A%8F%E5%B7%9E?format=j1&lang=zh
+仙桃,湖北省,2026-05-17,28,23,Patchy rain nearby,SSE,12,https://wttr.in/%E4%BB%99%E6%A1%83?format=j1&lang=zh
+仙桃,湖北省,2026-05-18,23,20,Light rain shower,SSE,12,https://wttr.in/%E4%BB%99%E6%A1%83?format=j1&lang=zh
+仙桃,湖北省,2026-05-19,21,20,Patchy rain nearby,SSE,12,https://wttr.in/%E4%BB%99%E6%A1%83?format=j1&lang=zh
+恩施,湖北省,2026-05-17,22,19,Light rain shower,NNE,4,https://wttr.in/%E6%81%A9%E6%96%BD?format=j1&lang=zh
+恩施,湖北省,2026-05-18,22,19,Light rain shower,NNE,4,https://wttr.in/%E6%81%A9%E6%96%BD?format=j1&lang=zh
+恩施,湖北省,2026-05-19,19,18,Moderate rain,NNE,4,https://wttr.in/%E6%81%A9%E6%96%BD?format=j1&lang=zh
+潜江,湖北省,2026-05-17,27,23,Light rain shower,S,15,https://wttr.in/%E6%BD%9C%E6%B1%9F?format=j1&lang=zh
+潜江,湖北省,2026-05-18,23,20,Light rain shower,S,15,https://wttr.in/%E6%BD%9C%E6%B1%9F?format=j1&lang=zh
+潜江,湖北省,2026-05-19,22,19,Patchy rain nearby,S,15,https://wttr.in/%E6%BD%9C%E6%B1%9F?format=j1&lang=zh
+天门,湖北省,2026-05-17,27,22,Patchy rain nearby,SSE,14,https://wttr.in/%E5%A4%A9%E9%97%A8?format=j1&lang=zh
+天门,湖北省,2026-05-18,23,20,Moderate or heavy rain shower,SSE,14,https://wttr.in/%E5%A4%A9%E9%97%A8?format=j1&lang=zh
+天门,湖北省,2026-05-19,22,20,Patchy rain nearby,SSE,14,https://wttr.in/%E5%A4%A9%E9%97%A8?format=j1&lang=zh
+神农架,湖北省,2026-05-17,20,18,Fog,E,4,https://wttr.in/%E7%A5%9E%E5%86%9C%E6%9E%B6?format=j1&lang=zh
+神农架,湖北省,2026-05-18,18,16,Light rain,E,4,https://wttr.in/%E7%A5%9E%E5%86%9C%E6%9E%B6?format=j1&lang=zh
+神农架,湖北省,2026-05-19,17,14,Patchy light drizzle,E,4,https://wttr.in/%E7%A5%9E%E5%86%9C%E6%9E%B6?format=j1&lang=zh
+长沙,湖南省,2026-05-17,30,21,Light rain shower,SSE,19,https://wttr.in/%E9%95%BF%E6%B2%99?format=j1&lang=zh
+长沙,湖南省,2026-05-18,28,21,Partly Cloudy,SSE,19,https://wttr.in/%E9%95%BF%E6%B2%99?format=j1&lang=zh
+长沙,湖南省,2026-05-19,21,20,Light rain shower,SSE,19,https://wttr.in/%E9%95%BF%E6%B2%99?format=j1&lang=zh
+株洲,湖南省,2026-05-17,31,21,Patchy rain nearby,SSE,13,https://wttr.in/%E6%A0%AA%E6%B4%B2?format=j1&lang=zh
+株洲,湖南省,2026-05-18,28,22,Partly Cloudy,SSE,13,https://wttr.in/%E6%A0%AA%E6%B4%B2?format=j1&lang=zh
+株洲,湖南省,2026-05-19,22,20,Light rain shower,SSE,13,https://wttr.in/%E6%A0%AA%E6%B4%B2?format=j1&lang=zh
+湘潭,湖南省,2026-05-17,30,21,Light rain shower,SSE,15,https://wttr.in/%E6%B9%98%E6%BD%AD?format=j1&lang=zh
+湘潭,湖南省,2026-05-18,29,22,Partly Cloudy,SSE,15,https://wttr.in/%E6%B9%98%E6%BD%AD?format=j1&lang=zh
+湘潭,湖南省,2026-05-19,21,20,Light rain shower,SSE,15,https://wttr.in/%E6%B9%98%E6%BD%AD?format=j1&lang=zh
+衡阳,湖南省,2026-05-17,30,22,Partly Cloudy,SSE,17,https://wttr.in/%E8%A1%A1%E9%98%B3?format=j1&lang=zh
+衡阳,湖南省,2026-05-18,30,23,Partly Cloudy,SSE,17,https://wttr.in/%E8%A1%A1%E9%98%B3?format=j1&lang=zh
+衡阳,湖南省,2026-05-19,24,21,Light rain shower,SSE,17,https://wttr.in/%E8%A1%A1%E9%98%B3?format=j1&lang=zh
+邵阳,湖南省,2026-05-17,29,22,Clear,SSE,16,https://wttr.in/%E9%82%B5%E9%98%B3?format=j1&lang=zh
+邵阳,湖南省,2026-05-18,30,22,Clear,SSE,16,https://wttr.in/%E9%82%B5%E9%98%B3?format=j1&lang=zh
+邵阳,湖南省,2026-05-19,21,20,Light rain shower,SSE,16,https://wttr.in/%E9%82%B5%E9%98%B3?format=j1&lang=zh
+岳阳,湖南省,2026-05-17,30,22,Light rain shower,SSE,17,https://wttr.in/%E5%B2%B3%E9%98%B3?format=j1&lang=zh
+岳阳,湖南省,2026-05-18,25,22,Patchy light rain,SSE,17,https://wttr.in/%E5%B2%B3%E9%98%B3?format=j1&lang=zh
+岳阳,湖南省,2026-05-19,21,19,Light rain shower,SSE,17,https://wttr.in/%E5%B2%B3%E9%98%B3?format=j1&lang=zh
+常德,湖南省,2026-05-17,29,22,Light rain shower,ESE,6,https://wttr.in/%E5%B8%B8%E5%BE%B7?format=j1&lang=zh
+常德,湖南省,2026-05-18,24,20,Light rain shower,ESE,6,https://wttr.in/%E5%B8%B8%E5%BE%B7?format=j1&lang=zh
+常德,湖南省,2026-05-19,22,19,Light rain,ESE,6,https://wttr.in/%E5%B8%B8%E5%BE%B7?format=j1&lang=zh
+张家界,湖南省,2026-05-17,26,21,Fog,E,4,https://wttr.in/%E5%BC%A0%E5%AE%B6%E7%95%8C?format=j1&lang=zh
+张家界,湖南省,2026-05-18,23,20,Light rain shower,E,4,https://wttr.in/%E5%BC%A0%E5%AE%B6%E7%95%8C?format=j1&lang=zh
+张家界,湖南省,2026-05-19,21,18,Fog,E,4,https://wttr.in/%E5%BC%A0%E5%AE%B6%E7%95%8C?format=j1&lang=zh
+益阳,湖南省,2026-05-17,30,22,Light rain shower,SSE,20,https://wttr.in/%E7%9B%8A%E9%98%B3?format=j1&lang=zh
+益阳,湖南省,2026-05-18,29,20,Patchy rain nearby,SSE,20,https://wttr.in/%E7%9B%8A%E9%98%B3?format=j1&lang=zh
+益阳,湖南省,2026-05-19,21,20,Light rain shower,SSE,20,https://wttr.in/%E7%9B%8A%E9%98%B3?format=j1&lang=zh
+郴州,湖南省,2026-05-17,30,19,Partly Cloudy,SSE,14,https://wttr.in/%E9%83%B4%E5%B7%9E?format=j1&lang=zh
+郴州,湖南省,2026-05-18,29,20,Partly Cloudy,SSE,14,https://wttr.in/%E9%83%B4%E5%B7%9E?format=j1&lang=zh
+郴州,湖南省,2026-05-19,29,21,Partly Cloudy,SSE,14,https://wttr.in/%E9%83%B4%E5%B7%9E?format=j1&lang=zh
+永州,湖南省,2026-05-17,31,22,Patchy rain nearby,S,13,https://wttr.in/%E6%B0%B8%E5%B7%9E?format=j1&lang=zh
+永州,湖南省,2026-05-18,30,22,Partly Cloudy,S,13,https://wttr.in/%E6%B0%B8%E5%B7%9E?format=j1&lang=zh
+永州,湖南省,2026-05-19,26,21,Patchy rain nearby,S,13,https://wttr.in/%E6%B0%B8%E5%B7%9E?format=j1&lang=zh
+怀化,湖南省,2026-05-17,30,21,Light rain shower,S,8,https://wttr.in/%E6%80%80%E5%8C%96?format=j1&lang=zh
+怀化,湖南省,2026-05-18,28,21,Mist,S,8,https://wttr.in/%E6%80%80%E5%8C%96?format=j1&lang=zh
+怀化,湖南省,2026-05-19,21,19,Light rain shower,S,8,https://wttr.in/%E6%80%80%E5%8C%96?format=j1&lang=zh
+娄底,湖南省,2026-05-17,28,22,Patchy rain nearby,SSE,14,https://wttr.in/%E5%A8%84%E5%BA%95?format=j1&lang=zh
+娄底,湖南省,2026-05-18,29,22,Partly Cloudy,SSE,14,https://wttr.in/%E5%A8%84%E5%BA%95?format=j1&lang=zh
+娄底,湖南省,2026-05-19,20,20,Light rain shower,SSE,14,https://wttr.in/%E5%A8%84%E5%BA%95?format=j1&lang=zh
+湘西,湖南省,2026-05-17,27,20,Light rain shower,SSE,11,https://wttr.in/%E6%B9%98%E8%A5%BF?format=j1&lang=zh
+湘西,湖南省,2026-05-18,26,20,Light rain shower,SSE,11,https://wttr.in/%E6%B9%98%E8%A5%BF?format=j1&lang=zh
+湘西,湖南省,2026-05-19,21,18,Mist,SSE,11,https://wttr.in/%E6%B9%98%E8%A5%BF?format=j1&lang=zh
+深圳,广东省,2026-05-17,27,23,Cloudy,ESE,24,https://wttr.in/%E6%B7%B1%E5%9C%B3?format=j1&lang=zh
+深圳,广东省,2026-05-18,26,24,Partly Cloudy,ESE,24,https://wttr.in/%E6%B7%B1%E5%9C%B3?format=j1&lang=zh
+深圳,广东省,2026-05-19,29,24,Patchy rain nearby,ESE,24,https://wttr.in/%E6%B7%B1%E5%9C%B3?format=j1&lang=zh
+广州,广东省,2026-05-17,29,24,Patchy rain nearby,SE,19,https://wttr.in/%E5%B9%BF%E5%B7%9E?format=j1&lang=zh
+广州,广东省,2026-05-18,29,24,Overcast,SE,19,https://wttr.in/%E5%B9%BF%E5%B7%9E?format=j1&lang=zh
+广州,广东省,2026-05-19,31,24,Cloudy,SE,19,https://wttr.in/%E5%B9%BF%E5%B7%9E?format=j1&lang=zh
+珠海,广东省,2026-05-17,25,24,Patchy rain nearby,E,40,https://wttr.in/%E7%8F%A0%E6%B5%B7?format=j1&lang=zh
+珠海,广东省,2026-05-18,25,24,Patchy rain nearby,E,40,https://wttr.in/%E7%8F%A0%E6%B5%B7?format=j1&lang=zh
+珠海,广东省,2026-05-19,27,25,Patchy rain nearby,E,40,https://wttr.in/%E7%8F%A0%E6%B5%B7?format=j1&lang=zh
+汕头,广东省,2026-05-17,26,22,Patchy rain nearby,ENE,23,https://wttr.in/%E6%B1%95%E5%A4%B4?format=j1&lang=zh
+汕头,广东省,2026-05-18,26,22,Partly Cloudy,ENE,23,https://wttr.in/%E6%B1%95%E5%A4%B4?format=j1&lang=zh
+汕头,广东省,2026-05-19,27,22,Cloudy,ENE,23,https://wttr.in/%E6%B1%95%E5%A4%B4?format=j1&lang=zh
+佛山,广东省,2026-05-17,29,24,Cloudy,ESE,18,https://wttr.in/%E4%BD%9B%E5%B1%B1?format=j1&lang=zh
+佛山,广东省,2026-05-18,29,24,Overcast,ESE,18,https://wttr.in/%E4%BD%9B%E5%B1%B1?format=j1&lang=zh
+佛山,广东省,2026-05-19,31,25,Cloudy,ESE,18,https://wttr.in/%E4%BD%9B%E5%B1%B1?format=j1&lang=zh
+韶关,广东省,2026-05-17,27,21,Patchy rain nearby,SSW,4,https://wttr.in/%E9%9F%B6%E5%85%B3?format=j1&lang=zh
+韶关,广东省,2026-05-18,27,21,Mist,SSW,4,https://wttr.in/%E9%9F%B6%E5%85%B3?format=j1&lang=zh
+韶关,广东省,2026-05-19,28,21,Patchy rain nearby,SSW,4,https://wttr.in/%E9%9F%B6%E5%85%B3?format=j1&lang=zh
+湛江,广东省,2026-05-17,29,25,Patchy rain nearby,ESE,29,https://wttr.in/%E6%B9%9B%E6%B1%9F?format=j1&lang=zh
+湛江,广东省,2026-05-18,30,26,Patchy rain nearby,ESE,29,https://wttr.in/%E6%B9%9B%E6%B1%9F?format=j1&lang=zh
+湛江,广东省,2026-05-19,31,26,Patchy rain nearby,ESE,29,https://wttr.in/%E6%B9%9B%E6%B1%9F?format=j1&lang=zh
+肇庆,广东省,2026-05-17,27,22,Patchy rain nearby,ESE,10,https://wttr.in/%E8%82%87%E5%BA%86?format=j1&lang=zh
+肇庆,广东省,2026-05-18,28,23,Patchy rain nearby,ESE,10,https://wttr.in/%E8%82%87%E5%BA%86?format=j1&lang=zh
+肇庆,广东省,2026-05-19,28,23,Mist,ESE,10,https://wttr.in/%E8%82%87%E5%BA%86?format=j1&lang=zh
+江门,广东省,2026-05-17,29,24,Cloudy,ESE,29,https://wttr.in/%E6%B1%9F%E9%97%A8?format=j1&lang=zh
+江门,广东省,2026-05-18,29,24,Patchy rain nearby,ESE,29,https://wttr.in/%E6%B1%9F%E9%97%A8?format=j1&lang=zh
+江门,广东省,2026-05-19,30,24,Patchy rain nearby,ESE,29,https://wttr.in/%E6%B1%9F%E9%97%A8?format=j1&lang=zh
+茂名,广东省,2026-05-17,28,24,Cloudy,ESE,30,https://wttr.in/%E8%8C%82%E5%90%8D?format=j1&lang=zh
+茂名,广东省,2026-05-18,29,24,Partly Cloudy,ESE,30,https://wttr.in/%E8%8C%82%E5%90%8D?format=j1&lang=zh
+茂名,广东省,2026-05-19,29,24,Patchy rain nearby,ESE,30,https://wttr.in/%E8%8C%82%E5%90%8D?format=j1&lang=zh
+惠州,广东省,2026-05-17,27,21,Patchy rain nearby,SE,10,https://wttr.in/%E6%83%A0%E5%B7%9E?format=j1&lang=zh
+惠州,广东省,2026-05-18,26,21,Cloudy,SE,10,https://wttr.in/%E6%83%A0%E5%B7%9E?format=j1&lang=zh
+惠州,广东省,2026-05-19,29,21,Cloudy,SE,10,https://wttr.in/%E6%83%A0%E5%B7%9E?format=j1&lang=zh
+梅州,广东省,2026-05-17,27,19,Mist,NE,6,https://wttr.in/%E6%A2%85%E5%B7%9E?format=j1&lang=zh
+梅州,广东省,2026-05-18,30,20,Partly Cloudy,NE,6,https://wttr.in/%E6%A2%85%E5%B7%9E?format=j1&lang=zh
+梅州,广东省,2026-05-19,29,19,Clear,NE,6,https://wttr.in/%E6%A2%85%E5%B7%9E?format=j1&lang=zh
+汕尾,广东省,2026-05-17,25,23,Light rain shower,E,26,https://wttr.in/%E6%B1%95%E5%B0%BE?format=j1&lang=zh
+汕尾,广东省,2026-05-18,25,23,Partly Cloudy,E,26,https://wttr.in/%E6%B1%95%E5%B0%BE?format=j1&lang=zh
+汕尾,广东省,2026-05-19,27,23,Cloudy,E,26,https://wttr.in/%E6%B1%95%E5%B0%BE?format=j1&lang=zh
+阳江,广东省,2026-05-17,29,23,Mist,SE,18,https://wttr.in/%E9%98%B3%E6%B1%9F?format=j1&lang=zh
+阳江,广东省,2026-05-18,30,22,Patchy rain nearby,SE,18,https://wttr.in/%E9%98%B3%E6%B1%9F?format=j1&lang=zh
+阳江,广东省,2026-05-19,28,23,Patchy rain nearby,SE,18,https://wttr.in/%E9%98%B3%E6%B1%9F?format=j1&lang=zh
+清远,广东省,2026-05-17,27,23,Light rain shower,SE,9,https://wttr.in/%E6%B8%85%E8%BF%9C?format=j1&lang=zh
+清远,广东省,2026-05-18,27,22,Overcast,SE,9,https://wttr.in/%E6%B8%85%E8%BF%9C?format=j1&lang=zh
+清远,广东省,2026-05-19,29,22,Overcast,SE,9,https://wttr.in/%E6%B8%85%E8%BF%9C?format=j1&lang=zh
+东莞,广东省,2026-05-17,29,23,Patchy rain nearby,ESE,18,https://wttr.in/%E4%B8%9C%E8%8E%9E?format=j1&lang=zh
+东莞,广东省,2026-05-18,29,24,Partly Cloudy,ESE,18,https://wttr.in/%E4%B8%9C%E8%8E%9E?format=j1&lang=zh
+东莞,广东省,2026-05-19,30,24,Cloudy,ESE,18,https://wttr.in/%E4%B8%9C%E8%8E%9E?format=j1&lang=zh
+中山,广东省,2026-05-17,29,24,Partly Cloudy,ESE,29,https://wttr.in/%E4%B8%AD%E5%B1%B1?format=j1&lang=zh
+中山,广东省,2026-05-18,28,25,Cloudy,ESE,29,https://wttr.in/%E4%B8%AD%E5%B1%B1?format=j1&lang=zh
+中山,广东省,2026-05-19,29,25,Patchy rain nearby,ESE,29,https://wttr.in/%E4%B8%AD%E5%B1%B1?format=j1&lang=zh
+潮州,广东省,2026-05-17,27,21,Overcast,E,10,https://wttr.in/%E6%BD%AE%E5%B7%9E?format=j1&lang=zh
+潮州,广东省,2026-05-18,28,20,Partly Cloudy,E,10,https://wttr.in/%E6%BD%AE%E5%B7%9E?format=j1&lang=zh
+潮州,广东省,2026-05-19,29,21,Partly Cloudy,E,10,https://wttr.in/%E6%BD%AE%E5%B7%9E?format=j1&lang=zh
+揭阳,广东省,2026-05-17,27,21,Patchy rain nearby,ESE,8,https://wttr.in/%E6%8F%AD%E9%98%B3?format=j1&lang=zh
+揭阳,广东省,2026-05-18,27,21,Partly Cloudy,ESE,8,https://wttr.in/%E6%8F%AD%E9%98%B3?format=j1&lang=zh
+揭阳,广东省,2026-05-19,28,21,Cloudy,ESE,8,https://wttr.in/%E6%8F%AD%E9%98%B3?format=j1&lang=zh
+云浮,广东省,2026-05-17,27,22,Mist,ESE,14,https://wttr.in/%E4%BA%91%E6%B5%AE?format=j1&lang=zh
+云浮,广东省,2026-05-18,28,22,Mist,ESE,14,https://wttr.in/%E4%BA%91%E6%B5%AE?format=j1&lang=zh
+云浮,广东省,2026-05-19,28,23,Mist,ESE,14,https://wttr.in/%E4%BA%91%E6%B5%AE?format=j1&lang=zh
+南宁,广西壮族自治区,2026-05-17,29,24,Cloudy,ESE,24,https://wttr.in/%E5%8D%97%E5%AE%81?format=j1&lang=zh
+南宁,广西壮族自治区,2026-05-18,29,23,Light rain shower,ESE,24,https://wttr.in/%E5%8D%97%E5%AE%81?format=j1&lang=zh
+南宁,广西壮族自治区,2026-05-19,30,24,Light rain shower,ESE,24,https://wttr.in/%E5%8D%97%E5%AE%81?format=j1&lang=zh
+柳州,广西壮族自治区,2026-05-17,28,24,Patchy rain nearby,SSE,15,https://wttr.in/%E6%9F%B3%E5%B7%9E?format=j1&lang=zh
+柳州,广西壮族自治区,2026-05-18,28,24,Light rain shower,SSE,15,https://wttr.in/%E6%9F%B3%E5%B7%9E?format=j1&lang=zh
+柳州,广西壮族自治区,2026-05-19,29,24,Light rain shower,SSE,15,https://wttr.in/%E6%9F%B3%E5%B7%9E?format=j1&lang=zh
+桂林,广西壮族自治区,2026-05-17,29,22,Patchy rain nearby,S,18,https://wttr.in/%E6%A1%82%E6%9E%97?format=j1&lang=zh
+桂林,广西壮族自治区,2026-05-18,27,23,Patchy rain nearby,S,18,https://wttr.in/%E6%A1%82%E6%9E%97?format=j1&lang=zh
+桂林,广西壮族自治区,2026-05-19,27,23,Patchy rain nearby,S,18,https://wttr.in/%E6%A1%82%E6%9E%97?format=j1&lang=zh
+梧州,广西壮族自治区,2026-05-17,28,23,Patchy rain nearby,ESE,14,https://wttr.in/%E6%A2%A7%E5%B7%9E?format=j1&lang=zh
+梧州,广西壮族自治区,2026-05-18,29,22,Patchy rain nearby,ESE,14,https://wttr.in/%E6%A2%A7%E5%B7%9E?format=j1&lang=zh
+梧州,广西壮族自治区,2026-05-19,29,23,Mist,ESE,14,https://wttr.in/%E6%A2%A7%E5%B7%9E?format=j1&lang=zh
+北海,广西壮族自治区,2026-05-17,29,25,Patchy rain nearby,ESE,32,https://wttr.in/%E5%8C%97%E6%B5%B7?format=j1&lang=zh
+北海,广西壮族自治区,2026-05-18,28,26,Partly Cloudy,ESE,32,https://wttr.in/%E5%8C%97%E6%B5%B7?format=j1&lang=zh
+北海,广西壮族自治区,2026-05-19,29,26,Light rain shower,ESE,32,https://wttr.in/%E5%8C%97%E6%B5%B7?format=j1&lang=zh
+防城港,广西壮族自治区,2026-05-17,30,25,Patchy rain nearby,SE,26,https://wttr.in/%E9%98%B2%E5%9F%8E%E6%B8%AF?format=j1&lang=zh
+防城港,广西壮族自治区,2026-05-18,29,25,Light rain shower,SE,26,https://wttr.in/%E9%98%B2%E5%9F%8E%E6%B8%AF?format=j1&lang=zh
+防城港,广西壮族自治区,2026-05-19,31,25,Patchy rain nearby,SE,26,https://wttr.in/%E9%98%B2%E5%9F%8E%E6%B8%AF?format=j1&lang=zh
+钦州,广西壮族自治区,2026-05-17,30,25,Patchy rain nearby,SE,26,https://wttr.in/%E9%92%A6%E5%B7%9E?format=j1&lang=zh
+钦州,广西壮族自治区,2026-05-18,29,25,Light rain shower,SE,26,https://wttr.in/%E9%92%A6%E5%B7%9E?format=j1&lang=zh
+钦州,广西壮族自治区,2026-05-19,31,25,Patchy rain nearby,SE,26,https://wttr.in/%E9%92%A6%E5%B7%9E?format=j1&lang=zh
+贵港,广西壮族自治区,2026-05-17,29,23,Overcast,E,14,https://wttr.in/%E8%B4%B5%E6%B8%AF?format=j1&lang=zh
+贵港,广西壮族自治区,2026-05-18,29,23,Patchy rain nearby,E,14,https://wttr.in/%E8%B4%B5%E6%B8%AF?format=j1&lang=zh
+贵港,广西壮族自治区,2026-05-19,30,24,Patchy rain nearby,E,14,https://wttr.in/%E8%B4%B5%E6%B8%AF?format=j1&lang=zh
+玉林,广西壮族自治区,2026-05-17,20,14,Clear,ENE,12,https://wttr.in/%E7%8E%89%E6%9E%97?format=j1&lang=zh
+玉林,广西壮族自治区,2026-05-18,26,14,Clear,ENE,12,https://wttr.in/%E7%8E%89%E6%9E%97?format=j1&lang=zh
+玉林,广西壮族自治区,2026-05-19,27,17,Clear,ENE,12,https://wttr.in/%E7%8E%89%E6%9E%97?format=j1&lang=zh
+百色,广西壮族自治区,2026-05-17,27,23,Light rain shower,ESE,10,https://wttr.in/%E7%99%BE%E8%89%B2?format=j1&lang=zh
+百色,广西壮族自治区,2026-05-18,29,22,Light rain shower,ESE,10,https://wttr.in/%E7%99%BE%E8%89%B2?format=j1&lang=zh
+百色,广西壮族自治区,2026-05-19,30,22,Fog,ESE,10,https://wttr.in/%E7%99%BE%E8%89%B2?format=j1&lang=zh
+贺州,广西壮族自治区,2026-05-17,28,21,Mist,SE,11,https://wttr.in/%E8%B4%BA%E5%B7%9E?format=j1&lang=zh
+贺州,广西壮族自治区,2026-05-18,28,22,Patchy rain nearby,SE,11,https://wttr.in/%E8%B4%BA%E5%B7%9E?format=j1&lang=zh
+贺州,广西壮族自治区,2026-05-19,28,22,Patchy rain nearby,SE,11,https://wttr.in/%E8%B4%BA%E5%B7%9E?format=j1&lang=zh
+河池,广西壮族自治区,2026-05-17,25,22,Light rain shower,ESE,9,https://wttr.in/%E6%B2%B3%E6%B1%A0?format=j1&lang=zh
+河池,广西壮族自治区,2026-05-18,24,22,Light rain shower,ESE,9,https://wttr.in/%E6%B2%B3%E6%B1%A0?format=j1&lang=zh
+河池,广西壮族自治区,2026-05-19,26,22,Light rain shower,ESE,9,https://wttr.in/%E6%B2%B3%E6%B1%A0?format=j1&lang=zh
+来宾,广西壮族自治区,2026-05-17,28,24,Cloudy,SE,15,https://wttr.in/%E6%9D%A5%E5%AE%BE?format=j1&lang=zh
+来宾,广西壮族自治区,2026-05-18,29,23,Light rain shower,SE,15,https://wttr.in/%E6%9D%A5%E5%AE%BE?format=j1&lang=zh
+来宾,广西壮族自治区,2026-05-19,30,24,Overcast,SE,15,https://wttr.in/%E6%9D%A5%E5%AE%BE?format=j1&lang=zh
+崇左,广西壮族自治区,2026-05-17,29,24,Patchy rain nearby,SE,12,https://wttr.in/%E5%B4%87%E5%B7%A6?format=j1&lang=zh
+崇左,广西壮族自治区,2026-05-18,30,23,Patchy rain nearby,SE,12,https://wttr.in/%E5%B4%87%E5%B7%A6?format=j1&lang=zh
+崇左,广西壮族自治区,2026-05-19,30,23,Mist,SE,12,https://wttr.in/%E5%B4%87%E5%B7%A6?format=j1&lang=zh
+海口,海南省,2026-05-17,29,25,Partly Cloudy,ESE,24,https://wttr.in/%E6%B5%B7%E5%8F%A3?format=j1&lang=zh
+海口,海南省,2026-05-18,31,25,Partly Cloudy,ESE,24,https://wttr.in/%E6%B5%B7%E5%8F%A3?format=j1&lang=zh
+海口,海南省,2026-05-19,28,25,Partly Cloudy,ESE,24,https://wttr.in/%E6%B5%B7%E5%8F%A3?format=j1&lang=zh
+三亚,海南省,2026-05-17,31,25,Cloudy,SE,17,https://wttr.in/%E4%B8%89%E4%BA%9A?format=j1&lang=zh
+三亚,海南省,2026-05-18,28,26,Patchy rain nearby,SE,17,https://wttr.in/%E4%B8%89%E4%BA%9A?format=j1&lang=zh
+三亚,海南省,2026-05-19,30,26,Patchy rain nearby,SE,17,https://wttr.in/%E4%B8%89%E4%BA%9A?format=j1&lang=zh
+三沙,海南省,2026-05-17,27,26,Patchy light rain in area with thunder,S,30,https://wttr.in/%E4%B8%89%E6%B2%99?format=j1&lang=zh
+三沙,海南省,2026-05-18,29,28,Light rain shower,S,30,https://wttr.in/%E4%B8%89%E6%B2%99?format=j1&lang=zh
+三沙,海南省,2026-05-19,29,29,Light rain shower,S,30,https://wttr.in/%E4%B8%89%E6%B2%99?format=j1&lang=zh
+儋州,海南省,2026-05-17,32,23,Clear,ESE,15,https://wttr.in/%E5%84%8B%E5%B7%9E?format=j1&lang=zh
+儋州,海南省,2026-05-18,33,23,Partly Cloudy,ESE,15,https://wttr.in/%E5%84%8B%E5%B7%9E?format=j1&lang=zh
+儋州,海南省,2026-05-19,30,24,Cloudy,ESE,15,https://wttr.in/%E5%84%8B%E5%B7%9E?format=j1&lang=zh
+五指山,海南省,2026-05-17,28,20,Fog,SE,6,https://wttr.in/%E4%BA%94%E6%8C%87%E5%B1%B1?format=j1&lang=zh
+五指山,海南省,2026-05-18,29,22,Fog,SE,6,https://wttr.in/%E4%BA%94%E6%8C%87%E5%B1%B1?format=j1&lang=zh
+五指山,海南省,2026-05-19,27,21,Fog,SE,6,https://wttr.in/%E4%BA%94%E6%8C%87%E5%B1%B1?format=j1&lang=zh
+琼海,海南省,2026-05-17,29,24,Mist,SE,23,https://wttr.in/%E7%90%BC%E6%B5%B7?format=j1&lang=zh
+琼海,海南省,2026-05-18,31,25,Patchy rain nearby,SE,23,https://wttr.in/%E7%90%BC%E6%B5%B7?format=j1&lang=zh
+琼海,海南省,2026-05-19,28,25,Partly Cloudy,SE,23,https://wttr.in/%E7%90%BC%E6%B5%B7?format=j1&lang=zh
+文昌,海南省,2026-05-17,27,25,Patchy rain nearby,SE,24,https://wttr.in/%E6%96%87%E6%98%8C?format=j1&lang=zh
+文昌,海南省,2026-05-18,30,25,Patchy rain nearby,SE,24,https://wttr.in/%E6%96%87%E6%98%8C?format=j1&lang=zh
+文昌,海南省,2026-05-19,28,26,Cloudy,SE,24,https://wttr.in/%E6%96%87%E6%98%8C?format=j1&lang=zh
+万宁,海南省,2026-05-17,28,25,Partly Cloudy,SSE,16,https://wttr.in/%E4%B8%87%E5%AE%81?format=j1&lang=zh
+万宁,海南省,2026-05-18,29,26,Light rain shower,SSE,16,https://wttr.in/%E4%B8%87%E5%AE%81?format=j1&lang=zh
+万宁,海南省,2026-05-19,28,26,Patchy rain nearby,SSE,16,https://wttr.in/%E4%B8%87%E5%AE%81?format=j1&lang=zh
+东方,海南省,2026-05-17,31,26,Clear,SW,7,https://wttr.in/%E4%B8%9C%E6%96%B9?format=j1&lang=zh
+东方,海南省,2026-05-18,31,26,Clear,SW,7,https://wttr.in/%E4%B8%9C%E6%96%B9?format=j1&lang=zh
+东方,海南省,2026-05-19,31,26,Partly Cloudy,SW,7,https://wttr.in/%E4%B8%9C%E6%96%B9?format=j1&lang=zh
+定安,海南省,2026-05-17,31,23,Partly Cloudy,SE,22,https://wttr.in/%E5%AE%9A%E5%AE%89?format=j1&lang=zh
+定安,海南省,2026-05-18,32,24,Mist,SE,22,https://wttr.in/%E5%AE%9A%E5%AE%89?format=j1&lang=zh
+定安,海南省,2026-05-19,31,24,Mist,SE,22,https://wttr.in/%E5%AE%9A%E5%AE%89?format=j1&lang=zh
+屯昌,海南省,2026-05-17,31,23,Partly Cloudy,SE,22,https://wttr.in/%E5%B1%AF%E6%98%8C?format=j1&lang=zh
+屯昌,海南省,2026-05-18,32,24,Mist,SE,22,https://wttr.in/%E5%B1%AF%E6%98%8C?format=j1&lang=zh
+屯昌,海南省,2026-05-19,31,24,Mist,SE,22,https://wttr.in/%E5%B1%AF%E6%98%8C?format=j1&lang=zh
+澄迈,海南省,2026-05-17,31,23,Partly Cloudy,SE,23,https://wttr.in/%E6%BE%84%E8%BF%88?format=j1&lang=zh
+澄迈,海南省,2026-05-18,32,24,Mist,SE,23,https://wttr.in/%E6%BE%84%E8%BF%88?format=j1&lang=zh
+澄迈,海南省,2026-05-19,31,24,Mist,SE,23,https://wttr.in/%E6%BE%84%E8%BF%88?format=j1&lang=zh
+临高,海南省,2026-05-17,32,23,Clear,ESE,14,https://wttr.in/%E4%B8%B4%E9%AB%98?format=j1&lang=zh
+临高,海南省,2026-05-18,33,23,Partly Cloudy,ESE,14,https://wttr.in/%E4%B8%B4%E9%AB%98?format=j1&lang=zh
+临高,海南省,2026-05-19,30,24,Cloudy,ESE,14,https://wttr.in/%E4%B8%B4%E9%AB%98?format=j1&lang=zh
+陵水,海南省,2026-05-17,27,26,Partly Cloudy,SSE,23,https://wttr.in/%E9%99%B5%E6%B0%B4?format=j1&lang=zh
+陵水,海南省,2026-05-18,27,26,Patchy light rain,SSE,23,https://wttr.in/%E9%99%B5%E6%B0%B4?format=j1&lang=zh
+陵水,海南省,2026-05-19,27,26,Light rain shower,SSE,23,https://wttr.in/%E9%99%B5%E6%B0%B4?format=j1&lang=zh
+保亭,海南省,2026-05-17,28,20,Fog,SE,6,https://wttr.in/%E4%BF%9D%E4%BA%AD?format=j1&lang=zh
+保亭,海南省,2026-05-18,29,22,Fog,SE,6,https://wttr.in/%E4%BF%9D%E4%BA%AD?format=j1&lang=zh
+保亭,海南省,2026-05-19,27,21,Fog,SE,6,https://wttr.in/%E4%BF%9D%E4%BA%AD?format=j1&lang=zh
+琼中,海南省,2026-05-17,29,22,Mist,SE,10,https://wttr.in/%E7%90%BC%E4%B8%AD?format=j1&lang=zh
+琼中,海南省,2026-05-18,31,22,Fog,SE,10,https://wttr.in/%E7%90%BC%E4%B8%AD?format=j1&lang=zh
+琼中,海南省,2026-05-19,28,22,Mist,SE,10,https://wttr.in/%E7%90%BC%E4%B8%AD?format=j1&lang=zh
+成都,四川省,2026-05-17,26,20,Patchy rain nearby,ENE,5,https://wttr.in/%E6%88%90%E9%83%BD?format=j1&lang=zh
+成都,四川省,2026-05-18,32,20,Patchy rain nearby,ENE,5,https://wttr.in/%E6%88%90%E9%83%BD?format=j1&lang=zh
+成都,四川省,2026-05-19,30,22,Patchy rain nearby,ENE,5,https://wttr.in/%E6%88%90%E9%83%BD?format=j1&lang=zh
+自贡,四川省,2026-05-17,24,21,Patchy rain nearby,SSE,4,https://wttr.in/%E8%87%AA%E8%B4%A1?format=j1&lang=zh
+自贡,四川省,2026-05-18,22,20,Light rain shower,SSE,4,https://wttr.in/%E8%87%AA%E8%B4%A1?format=j1&lang=zh
+自贡,四川省,2026-05-19,28,19,Partly Cloudy,SSE,4,https://wttr.in/%E8%87%AA%E8%B4%A1?format=j1&lang=zh
+攀枝花,四川省,2026-05-17,33,19,Patchy rain nearby,SE,5,https://wttr.in/%E6%94%80%E6%9E%9D%E8%8A%B1?format=j1&lang=zh
+攀枝花,四川省,2026-05-18,30,18,Patchy rain nearby,SE,5,https://wttr.in/%E6%94%80%E6%9E%9D%E8%8A%B1?format=j1&lang=zh
+攀枝花,四川省,2026-05-19,30,16,Patchy rain nearby,SE,5,https://wttr.in/%E6%94%80%E6%9E%9D%E8%8A%B1?format=j1&lang=zh
+泸州,四川省,2026-05-17,22,20,Light drizzle,SW,4,https://wttr.in/%E6%B3%B8%E5%B7%9E?format=j1&lang=zh
+泸州,四川省,2026-05-18,22,20,Mist,SW,4,https://wttr.in/%E6%B3%B8%E5%B7%9E?format=j1&lang=zh
+泸州,四川省,2026-05-19,28,19,Partly Cloudy,SW,4,https://wttr.in/%E6%B3%B8%E5%B7%9E?format=j1&lang=zh
+德阳,四川省,2026-05-17,27,21,Overcast,ENE,12,https://wttr.in/%E5%BE%B7%E9%98%B3?format=j1&lang=zh
+德阳,四川省,2026-05-18,32,19,Patchy rain nearby,ENE,12,https://wttr.in/%E5%BE%B7%E9%98%B3?format=j1&lang=zh
+德阳,四川省,2026-05-19,29,22,Partly Cloudy,ENE,12,https://wttr.in/%E5%BE%B7%E9%98%B3?format=j1&lang=zh
+绵阳,四川省,2026-05-17,27,20,Patchy rain nearby,E,8,https://wttr.in/%E7%BB%B5%E9%98%B3?format=j1&lang=zh
+绵阳,四川省,2026-05-18,31,19,Clear,E,8,https://wttr.in/%E7%BB%B5%E9%98%B3?format=j1&lang=zh
+绵阳,四川省,2026-05-19,28,21,Partly Cloudy,E,8,https://wttr.in/%E7%BB%B5%E9%98%B3?format=j1&lang=zh
+广元,四川省,2026-05-17,21,14,Light rain shower,NNE,9,https://wttr.in/%E5%B9%BF%E5%85%83?format=j1&lang=zh
+广元,四川省,2026-05-18,29,12,Clear,NNE,9,https://wttr.in/%E5%B9%BF%E5%85%83?format=j1&lang=zh
+广元,四川省,2026-05-19,27,15,Partly Cloudy,NNE,9,https://wttr.in/%E5%B9%BF%E5%85%83?format=j1&lang=zh
+遂宁,四川省,2026-05-17,24,21,Patchy rain nearby,NNW,9,https://wttr.in/%E9%81%82%E5%AE%81?format=j1&lang=zh
+遂宁,四川省,2026-05-18,28,20,Mist,NNW,9,https://wttr.in/%E9%81%82%E5%AE%81?format=j1&lang=zh
+遂宁,四川省,2026-05-19,24,20,Partly Cloudy,NNW,9,https://wttr.in/%E9%81%82%E5%AE%81?format=j1&lang=zh
+内江,四川省,2026-05-17,24,21,Overcast,SSW,4,https://wttr.in/%E5%86%85%E6%B1%9F?format=j1&lang=zh
+内江,四川省,2026-05-18,23,20,Light rain shower,SSW,4,https://wttr.in/%E5%86%85%E6%B1%9F?format=j1&lang=zh
+内江,四川省,2026-05-19,27,19,Partly Cloudy,SSW,4,https://wttr.in/%E5%86%85%E6%B1%9F?format=j1&lang=zh
+乐山,四川省,2026-05-17,15,13,Cloudy,N,22,https://wttr.in/%E4%B9%90%E5%B1%B1?format=j1&lang=zh
+乐山,四川省,2026-05-18,24,12,Partly Cloudy,N,22,https://wttr.in/%E4%B9%90%E5%B1%B1?format=j1&lang=zh
+乐山,四川省,2026-05-19,23,15,Clear,N,22,https://wttr.in/%E4%B9%90%E5%B1%B1?format=j1&lang=zh
+南充,四川省,2026-05-17,23,21,Patchy rain nearby,N,6,https://wttr.in/%E5%8D%97%E5%85%85?format=j1&lang=zh
+南充,四川省,2026-05-18,27,20,Mist,N,6,https://wttr.in/%E5%8D%97%E5%85%85?format=j1&lang=zh
+南充,四川省,2026-05-19,23,20,Patchy rain nearby,N,6,https://wttr.in/%E5%8D%97%E5%85%85?format=j1&lang=zh
+眉山,四川省,2026-05-17,26,20,Patchy light drizzle,ENE,4,https://wttr.in/%E7%9C%89%E5%B1%B1?format=j1&lang=zh
+眉山,四川省,2026-05-18,28,21,Partly Cloudy,ENE,4,https://wttr.in/%E7%9C%89%E5%B1%B1?format=j1&lang=zh
+眉山,四川省,2026-05-19,29,21,Partly Cloudy,ENE,4,https://wttr.in/%E7%9C%89%E5%B1%B1?format=j1&lang=zh
+达州,四川省,2026-05-17,23,20,Partly Cloudy,NE,4,https://wttr.in/%E8%BE%BE%E5%B7%9E?format=j1&lang=zh
+达州,四川省,2026-05-18,22,18,Mist,NE,4,https://wttr.in/%E8%BE%BE%E5%B7%9E?format=j1&lang=zh
+达州,四川省,2026-05-19,20,17,Light rain shower,NE,4,https://wttr.in/%E8%BE%BE%E5%B7%9E?format=j1&lang=zh
+雅安,四川省,2026-05-17,26,18,Patchy rain nearby,E,9,https://wttr.in/%E9%9B%85%E5%AE%89?format=j1&lang=zh
+雅安,四川省,2026-05-18,31,16,Patchy rain nearby,E,9,https://wttr.in/%E9%9B%85%E5%AE%89?format=j1&lang=zh
+雅安,四川省,2026-05-19,29,16,Patchy rain nearby,E,9,https://wttr.in/%E9%9B%85%E5%AE%89?format=j1&lang=zh
+广安,四川省,2026-05-17,21,20,Light rain,WSW,5,https://wttr.in/%E5%B9%BF%E5%AE%89?format=j1&lang=zh
+广安,四川省,2026-05-18,25,20,Mist,WSW,5,https://wttr.in/%E5%B9%BF%E5%AE%89?format=j1&lang=zh
+广安,四川省,2026-05-19,22,19,Light rain shower,WSW,5,https://wttr.in/%E5%B9%BF%E5%AE%89?format=j1&lang=zh
+宜宾,四川省,2026-05-17,23,21,Patchy rain nearby,SSE,4,https://wttr.in/%E5%AE%9C%E5%AE%BE?format=j1&lang=zh
+宜宾,四川省,2026-05-18,21,19,Light rain,SSE,4,https://wttr.in/%E5%AE%9C%E5%AE%BE?format=j1&lang=zh
+宜宾,四川省,2026-05-19,28,18,Cloudy,SSE,4,https://wttr.in/%E5%AE%9C%E5%AE%BE?format=j1&lang=zh
+巴中,四川省,2026-05-17,21,17,Light rain shower,N,5,https://wttr.in/%E5%B7%B4%E4%B8%AD?format=j1&lang=zh
+巴中,四川省,2026-05-18,27,16,Cloudy,N,5,https://wttr.in/%E5%B7%B4%E4%B8%AD?format=j1&lang=zh
+巴中,四川省,2026-05-19,24,17,Partly Cloudy,N,5,https://wttr.in/%E5%B7%B4%E4%B8%AD?format=j1&lang=zh
+资阳,四川省,2026-05-17,25,20,Patchy rain nearby,N,5,https://wttr.in/%E8%B5%84%E9%98%B3?format=j1&lang=zh
+资阳,四川省,2026-05-18,28,20,Cloudy,N,5,https://wttr.in/%E8%B5%84%E9%98%B3?format=j1&lang=zh
+资阳,四川省,2026-05-19,28,21,Partly Cloudy,N,5,https://wttr.in/%E8%B5%84%E9%98%B3?format=j1&lang=zh
+阿坝,四川省,2026-05-17,10,2,Heavy snow,NNE,8,https://wttr.in/%E9%98%BF%E5%9D%9D?format=j1&lang=zh
+阿坝,四川省,2026-05-18,5,2,Moderate or heavy snow in area with thunder,NNE,8,https://wttr.in/%E9%98%BF%E5%9D%9D?format=j1&lang=zh
+阿坝,四川省,2026-05-19,10,0,Moderate snow,NNE,8,https://wttr.in/%E9%98%BF%E5%9D%9D?format=j1&lang=zh
+甘孜,四川省,2026-05-17,10,4,Fog,ESE,5,https://wttr.in/%E7%94%98%E5%AD%9C?format=j1&lang=zh
+甘孜,四川省,2026-05-18,6,1,Heavy snow,ESE,5,https://wttr.in/%E7%94%98%E5%AD%9C?format=j1&lang=zh
+甘孜,四川省,2026-05-19,9,1,Heavy snow,ESE,5,https://wttr.in/%E7%94%98%E5%AD%9C?format=j1&lang=zh
+凉山,四川省,2026-05-17,21,20,Mist,WSW,4,https://wttr.in/%E5%87%89%E5%B1%B1?format=j1&lang=zh
+凉山,四川省,2026-05-18,24,21,Fog,WSW,4,https://wttr.in/%E5%87%89%E5%B1%B1?format=j1&lang=zh
+凉山,四川省,2026-05-19,22,18,Mist,WSW,4,https://wttr.in/%E5%87%89%E5%B1%B1?format=j1&lang=zh
+贵阳,贵州省,2026-05-17,23,20,Light drizzle,SSE,24,https://wttr.in/%E8%B4%B5%E9%98%B3?format=j1&lang=zh
+贵阳,贵州省,2026-05-18,21,19,Heavy rain,SSE,24,https://wttr.in/%E8%B4%B5%E9%98%B3?format=j1&lang=zh
+贵阳,贵州省,2026-05-19,22,18,Light rain shower,SSE,24,https://wttr.in/%E8%B4%B5%E9%98%B3?format=j1&lang=zh
+六盘水,贵州省,2026-05-17,24,16,Fog,SSE,16,https://wttr.in/%E5%85%AD%E7%9B%98%E6%B0%B4?format=j1&lang=zh
+六盘水,贵州省,2026-05-18,20,15,Light rain shower,SSE,16,https://wttr.in/%E5%85%AD%E7%9B%98%E6%B0%B4?format=j1&lang=zh
+六盘水,贵州省,2026-05-19,19,15,Light rain shower,SSE,16,https://wttr.in/%E5%85%AD%E7%9B%98%E6%B0%B4?format=j1&lang=zh
+遵义,贵州省,2026-05-17,25,19,Light rain shower,S,18,https://wttr.in/%E9%81%B5%E4%B9%89?format=j1&lang=zh
+遵义,贵州省,2026-05-18,25,19,Light rain shower,S,18,https://wttr.in/%E9%81%B5%E4%B9%89?format=j1&lang=zh
+遵义,贵州省,2026-05-19,24,18,Patchy rain nearby,S,18,https://wttr.in/%E9%81%B5%E4%B9%89?format=j1&lang=zh
+安顺,贵州省,2026-05-17,24,18,Light rain shower,S,26,https://wttr.in/%E5%AE%89%E9%A1%BA?format=j1&lang=zh
+安顺,贵州省,2026-05-18,22,18,Light rain shower,S,26,https://wttr.in/%E5%AE%89%E9%A1%BA?format=j1&lang=zh
+安顺,贵州省,2026-05-19,20,17,Moderate or heavy rain shower,S,26,https://wttr.in/%E5%AE%89%E9%A1%BA?format=j1&lang=zh
+毕节,贵州省,2026-05-17,23,16,Light rain shower,S,11,https://wttr.in/%E6%AF%95%E8%8A%82?format=j1&lang=zh
+毕节,贵州省,2026-05-18,18,16,Light rain shower,S,11,https://wttr.in/%E6%AF%95%E8%8A%82?format=j1&lang=zh
+毕节,贵州省,2026-05-19,19,14,Light rain shower,S,11,https://wttr.in/%E6%AF%95%E8%8A%82?format=j1&lang=zh
+铜仁,贵州省,2026-05-17,28,19,Fog,S,15,https://wttr.in/%E9%93%9C%E4%BB%81?format=j1&lang=zh
+铜仁,贵州省,2026-05-18,27,20,Light rain shower,S,15,https://wttr.in/%E9%93%9C%E4%BB%81?format=j1&lang=zh
+铜仁,贵州省,2026-05-19,21,19,Light rain shower,S,15,https://wttr.in/%E9%93%9C%E4%BB%81?format=j1&lang=zh
+黔西南,贵州省,2026-05-17,26,18,Light rain shower,S,16,https://wttr.in/%E9%BB%94%E8%A5%BF%E5%8D%97?format=j1&lang=zh
+黔西南,贵州省,2026-05-18,27,18,Fog,S,16,https://wttr.in/%E9%BB%94%E8%A5%BF%E5%8D%97?format=j1&lang=zh
+黔西南,贵州省,2026-05-19,26,19,Light rain shower,S,16,https://wttr.in/%E9%BB%94%E8%A5%BF%E5%8D%97?format=j1&lang=zh
+黔东南,贵州省,2026-05-17,25,20,Mist,S,14,https://wttr.in/%E9%BB%94%E4%B8%9C%E5%8D%97?format=j1&lang=zh
+黔东南,贵州省,2026-05-18,23,20,Patchy rain nearby,S,14,https://wttr.in/%E9%BB%94%E4%B8%9C%E5%8D%97?format=j1&lang=zh
+黔东南,贵州省,2026-05-19,23,20,Light rain shower,S,14,https://wttr.in/%E9%BB%94%E4%B8%9C%E5%8D%97?format=j1&lang=zh
+黔南,贵州省,2026-05-17,26,19,Mist,SE,4,https://wttr.in/%E9%BB%94%E5%8D%97?format=j1&lang=zh
+黔南,贵州省,2026-05-18,28,19,Partly Cloudy,SE,4,https://wttr.in/%E9%BB%94%E5%8D%97?format=j1&lang=zh
+黔南,贵州省,2026-05-19,29,19,Mist,SE,4,https://wttr.in/%E9%BB%94%E5%8D%97?format=j1&lang=zh
+昆明,云南省,2026-05-17,29,18,Clear,WSW,18,https://wttr.in/%E6%98%86%E6%98%8E?format=j1&lang=zh
+昆明,云南省,2026-05-18,30,18,Clear,WSW,18,https://wttr.in/%E6%98%86%E6%98%8E?format=j1&lang=zh
+昆明,云南省,2026-05-19,28,19,Clear,WSW,18,https://wttr.in/%E6%98%86%E6%98%8E?format=j1&lang=zh
+曲靖,云南省,2026-05-17,29,15,Patchy rain nearby,SW,26,https://wttr.in/%E6%9B%B2%E9%9D%96?format=j1&lang=zh
+曲靖,云南省,2026-05-18,29,14,Patchy rain nearby,SW,26,https://wttr.in/%E6%9B%B2%E9%9D%96?format=j1&lang=zh
+曲靖,云南省,2026-05-19,28,14,Patchy rain nearby,SW,26,https://wttr.in/%E6%9B%B2%E9%9D%96?format=j1&lang=zh
+玉溪,云南省,2026-05-17,26,8,Clear,NW,7,https://wttr.in/%E7%8E%89%E6%BA%AA?format=j1&lang=zh
+玉溪,云南省,2026-05-18,28,9,Clear,NW,7,https://wttr.in/%E7%8E%89%E6%BA%AA?format=j1&lang=zh
+玉溪,云南省,2026-05-19,28,12,Clear,NW,7,https://wttr.in/%E7%8E%89%E6%BA%AA?format=j1&lang=zh
+保山,云南省,2026-05-17,27,19,Clear,SE,23,https://wttr.in/%E4%BF%9D%E5%B1%B1?format=j1&lang=zh
+保山,云南省,2026-05-18,27,20,Clear,SE,23,https://wttr.in/%E4%BF%9D%E5%B1%B1?format=j1&lang=zh
+保山,云南省,2026-05-19,22,20,Partly Cloudy,SE,23,https://wttr.in/%E4%BF%9D%E5%B1%B1?format=j1&lang=zh
+昭通,云南省,2026-05-17,23,15,Light rain shower,NE,13,https://wttr.in/%E6%98%AD%E9%80%9A?format=j1&lang=zh
+昭通,云南省,2026-05-18,18,14,Mist,NE,13,https://wttr.in/%E6%98%AD%E9%80%9A?format=j1&lang=zh
+昭通,云南省,2026-05-19,20,12,Patchy rain nearby,NE,13,https://wttr.in/%E6%98%AD%E9%80%9A?format=j1&lang=zh
+丽江,云南省,2026-05-17,24,12,Clear,S,14,https://wttr.in/%E4%B8%BD%E6%B1%9F?format=j1&lang=zh
+丽江,云南省,2026-05-18,24,13,Clear,S,14,https://wttr.in/%E4%B8%BD%E6%B1%9F?format=j1&lang=zh
+丽江,云南省,2026-05-19,23,12,Patchy rain nearby,S,14,https://wttr.in/%E4%B8%BD%E6%B1%9F?format=j1&lang=zh
+普洱,云南省,2026-05-17,31,16,Clear,SW,9,https://wttr.in/%E6%99%AE%E6%B4%B1?format=j1&lang=zh
+普洱,云南省,2026-05-18,32,17,Patchy rain nearby,SW,9,https://wttr.in/%E6%99%AE%E6%B4%B1?format=j1&lang=zh
+普洱,云南省,2026-05-19,33,16,Clear,SW,9,https://wttr.in/%E6%99%AE%E6%B4%B1?format=j1&lang=zh
+临沧,云南省,2026-05-17,28,15,Clear,WSW,10,https://wttr.in/%E4%B8%B4%E6%B2%A7?format=j1&lang=zh
+临沧,云南省,2026-05-18,29,15,Clear,WSW,10,https://wttr.in/%E4%B8%B4%E6%B2%A7?format=j1&lang=zh
+临沧,云南省,2026-05-19,28,15,Clear,WSW,10,https://wttr.in/%E4%B8%B4%E6%B2%A7?format=j1&lang=zh
+楚雄,云南省,2026-05-17,30,14,Clear,SW,21,https://wttr.in/%E6%A5%9A%E9%9B%84?format=j1&lang=zh
+楚雄,云南省,2026-05-18,30,14,Clear,SW,21,https://wttr.in/%E6%A5%9A%E9%9B%84?format=j1&lang=zh
+楚雄,云南省,2026-05-19,30,15,Clear,SW,21,https://wttr.in/%E6%A5%9A%E9%9B%84?format=j1&lang=zh
+红河,云南省,2026-05-17,29,17,Clear,S,12,https://wttr.in/%E7%BA%A2%E6%B2%B3?format=j1&lang=zh
+红河,云南省,2026-05-18,30,17,Patchy rain nearby,S,12,https://wttr.in/%E7%BA%A2%E6%B2%B3?format=j1&lang=zh
+红河,云南省,2026-05-19,29,18,Patchy rain nearby,S,12,https://wttr.in/%E7%BA%A2%E6%B2%B3?format=j1&lang=zh
+文山,云南省,2026-05-17,28,17,Mist,S,22,https://wttr.in/%E6%96%87%E5%B1%B1?format=j1&lang=zh
+文山,云南省,2026-05-18,27,19,Light rain shower,S,22,https://wttr.in/%E6%96%87%E5%B1%B1?format=j1&lang=zh
+文山,云南省,2026-05-19,28,20,Fog,S,22,https://wttr.in/%E6%96%87%E5%B1%B1?format=j1&lang=zh
+西双版纳,云南省,2026-05-17,35,18,Patchy rain nearby,SSE,6,https://wttr.in/%E8%A5%BF%E5%8F%8C%E7%89%88%E7%BA%B3?format=j1&lang=zh
+西双版纳,云南省,2026-05-18,37,18,Patchy rain nearby,SSE,6,https://wttr.in/%E8%A5%BF%E5%8F%8C%E7%89%88%E7%BA%B3?format=j1&lang=zh
+西双版纳,云南省,2026-05-19,38,18,Clear,SSE,6,https://wttr.in/%E8%A5%BF%E5%8F%8C%E7%89%88%E7%BA%B3?format=j1&lang=zh
+大理,云南省,2026-05-17,26,12,Clear,WSW,15,https://wttr.in/%E5%A4%A7%E7%90%86?format=j1&lang=zh
+大理,云南省,2026-05-18,25,12,Clear,WSW,15,https://wttr.in/%E5%A4%A7%E7%90%86?format=j1&lang=zh
+大理,云南省,2026-05-19,25,11,Clear,WSW,15,https://wttr.in/%E5%A4%A7%E7%90%86?format=j1&lang=zh
+德宏,云南省,2026-05-17,30,13,Cloudy,WSW,8,https://wttr.in/%E5%BE%B7%E5%AE%8F?format=j1&lang=zh
+德宏,云南省,2026-05-18,31,13,Partly Cloudy,WSW,8,https://wttr.in/%E5%BE%B7%E5%AE%8F?format=j1&lang=zh
+德宏,云南省,2026-05-19,30,13,Clear,WSW,8,https://wttr.in/%E5%BE%B7%E5%AE%8F?format=j1&lang=zh
+怒江,云南省,2026-05-17,21,11,Mist,WSW,8,https://wttr.in/%E6%80%92%E6%B1%9F?format=j1&lang=zh
+怒江,云南省,2026-05-18,23,13,Patchy rain nearby,WSW,8,https://wttr.in/%E6%80%92%E6%B1%9F?format=j1&lang=zh
+怒江,云南省,2026-05-19,22,11,Patchy rain nearby,WSW,8,https://wttr.in/%E6%80%92%E6%B1%9F?format=j1&lang=zh
+迪庆,云南省,2026-05-17,15,5,Fog,SW,13,https://wttr.in/%E8%BF%AA%E5%BA%86?format=j1&lang=zh
+迪庆,云南省,2026-05-18,16,6,Patchy rain nearby,SW,13,https://wttr.in/%E8%BF%AA%E5%BA%86?format=j1&lang=zh
+迪庆,云南省,2026-05-19,15,4,Mist,SW,13,https://wttr.in/%E8%BF%AA%E5%BA%86?format=j1&lang=zh
+拉萨,西藏自治区,2026-05-17,29,12,Clear,NW,12,https://wttr.in/%E6%8B%89%E8%90%A8?format=j1&lang=zh
+拉萨,西藏自治区,2026-05-18,31,13,Clear,NW,12,https://wttr.in/%E6%8B%89%E8%90%A8?format=j1&lang=zh
+拉萨,西藏自治区,2026-05-19,29,14,Clear,NW,12,https://wttr.in/%E6%8B%89%E8%90%A8?format=j1&lang=zh
+日喀则,西藏自治区,2026-05-17,18,8,Clear,SSE,24,https://wttr.in/%E6%97%A5%E5%96%80%E5%88%99?format=j1&lang=zh
+日喀则,西藏自治区,2026-05-18,15,7,Clear,SSE,24,https://wttr.in/%E6%97%A5%E5%96%80%E5%88%99?format=j1&lang=zh
+日喀则,西藏自治区,2026-05-19,20,7,Clear,SSE,24,https://wttr.in/%E6%97%A5%E5%96%80%E5%88%99?format=j1&lang=zh
+昌都,西藏自治区,2026-05-17,11,3,Moderate or heavy snow in area with thunder,SW,10,https://wttr.in/%E6%98%8C%E9%83%BD?format=j1&lang=zh
+昌都,西藏自治区,2026-05-18,9,2,Light snow showers,SW,10,https://wttr.in/%E6%98%8C%E9%83%BD?format=j1&lang=zh
+昌都,西藏自治区,2026-05-19,14,2,Patchy moderate snow,SW,10,https://wttr.in/%E6%98%8C%E9%83%BD?format=j1&lang=zh
+林芝,西藏自治区,2026-05-17,6,1,Heavy snow,SSE,4,https://wttr.in/%E6%9E%97%E8%8A%9D?format=j1&lang=zh
+林芝,西藏自治区,2026-05-18,8,1,Moderate snow,SSE,4,https://wttr.in/%E6%9E%97%E8%8A%9D?format=j1&lang=zh
+林芝,西藏自治区,2026-05-19,16,-1,Mist,SSE,4,https://wttr.in/%E6%9E%97%E8%8A%9D?format=j1&lang=zh
+山南,西藏自治区,2026-05-17,16,6,Patchy light drizzle,SE,17,https://wttr.in/%E5%B1%B1%E5%8D%97?format=j1&lang=zh
+山南,西藏自治区,2026-05-18,18,7,Thundery outbreaks in nearby,SE,17,https://wttr.in/%E5%B1%B1%E5%8D%97?format=j1&lang=zh
+山南,西藏自治区,2026-05-19,19,7,Clear,SE,17,https://wttr.in/%E5%B1%B1%E5%8D%97?format=j1&lang=zh
+那曲,西藏自治区,2026-05-17,9,-0,Clear,SE,29,https://wttr.in/%E9%82%A3%E6%9B%B2?format=j1&lang=zh
+那曲,西藏自治区,2026-05-18,9,-2,Patchy rain nearby,SE,29,https://wttr.in/%E9%82%A3%E6%9B%B2?format=j1&lang=zh
+那曲,西藏自治区,2026-05-19,10,-2,Partly Cloudy,SE,29,https://wttr.in/%E9%82%A3%E6%9B%B2?format=j1&lang=zh
+阿里,西藏自治区,2026-05-17,12,0,Clear,WSW,29,https://wttr.in/%E9%98%BF%E9%87%8C?format=j1&lang=zh
+阿里,西藏自治区,2026-05-18,14,0,Clear,WSW,29,https://wttr.in/%E9%98%BF%E9%87%8C?format=j1&lang=zh
+阿里,西藏自治区,2026-05-19,16,1,Clear,WSW,29,https://wttr.in/%E9%98%BF%E9%87%8C?format=j1&lang=zh
+西安,陕西省,2026-05-17,20,17,Mist,WSW,22,https://wttr.in/%E8%A5%BF%E5%AE%89?format=j1&lang=zh
+西安,陕西省,2026-05-18,27,15,Partly Cloudy,WSW,22,https://wttr.in/%E8%A5%BF%E5%AE%89?format=j1&lang=zh
+西安,陕西省,2026-05-19,30,19,Clear,WSW,22,https://wttr.in/%E8%A5%BF%E5%AE%89?format=j1&lang=zh
+铜川,陕西省,2026-05-17,17,13,Mist,N,14,https://wttr.in/%E9%93%9C%E5%B7%9D?format=j1&lang=zh
+铜川,陕西省,2026-05-18,24,11,Clear,N,14,https://wttr.in/%E9%93%9C%E5%B7%9D?format=j1&lang=zh
+铜川,陕西省,2026-05-19,24,13,Clear,N,14,https://wttr.in/%E9%93%9C%E5%B7%9D?format=j1&lang=zh
+宝鸡,陕西省,2026-05-17,18,11,Fog,S,4,https://wttr.in/%E5%AE%9D%E9%B8%A1?format=j1&lang=zh
+宝鸡,陕西省,2026-05-18,25,9,Clear,S,4,https://wttr.in/%E5%AE%9D%E9%B8%A1?format=j1&lang=zh
+宝鸡,陕西省,2026-05-19,25,11,Clear,S,4,https://wttr.in/%E5%AE%9D%E9%B8%A1?format=j1&lang=zh
+咸阳,陕西省,2026-05-17,15,13,Mist,NNW,14,https://wttr.in/%E5%92%B8%E9%98%B3?format=j1&lang=zh
+咸阳,陕西省,2026-05-18,24,11,Clear,NNW,14,https://wttr.in/%E5%92%B8%E9%98%B3?format=j1&lang=zh
+咸阳,陕西省,2026-05-19,23,15,Clear,NNW,14,https://wttr.in/%E5%92%B8%E9%98%B3?format=j1&lang=zh
+渭南,陕西省,2026-05-17,19,17,Fog,SW,12,https://wttr.in/%E6%B8%AD%E5%8D%97?format=j1&lang=zh
+渭南,陕西省,2026-05-18,26,15,Partly Cloudy,SW,12,https://wttr.in/%E6%B8%AD%E5%8D%97?format=j1&lang=zh
+渭南,陕西省,2026-05-19,29,18,Clear,SW,12,https://wttr.in/%E6%B8%AD%E5%8D%97?format=j1&lang=zh
+延安,陕西省,2026-05-17,16,11,Mist,NNW,24,https://wttr.in/%E5%BB%B6%E5%AE%89?format=j1&lang=zh
+延安,陕西省,2026-05-18,25,10,Partly Cloudy,NNW,24,https://wttr.in/%E5%BB%B6%E5%AE%89?format=j1&lang=zh
+延安,陕西省,2026-05-19,25,13,Clear,NNW,24,https://wttr.in/%E5%BB%B6%E5%AE%89?format=j1&lang=zh
+汉中,陕西省,2026-05-17,19,15,Light rain shower,WNW,6,https://wttr.in/%E6%B1%89%E4%B8%AD?format=j1&lang=zh
+汉中,陕西省,2026-05-18,26,13,Partly Cloudy,WNW,6,https://wttr.in/%E6%B1%89%E4%B8%AD?format=j1&lang=zh
+汉中,陕西省,2026-05-19,27,15,Partly Cloudy,WNW,6,https://wttr.in/%E6%B1%89%E4%B8%AD?format=j1&lang=zh
+榆林,陕西省,2026-05-17,20,14,Clear,NNE,10,https://wttr.in/%E6%A6%86%E6%9E%97?format=j1&lang=zh
+榆林,陕西省,2026-05-18,26,14,Clear,NNE,10,https://wttr.in/%E6%A6%86%E6%9E%97?format=j1&lang=zh
+榆林,陕西省,2026-05-19,27,17,Clear,NNE,10,https://wttr.in/%E6%A6%86%E6%9E%97?format=j1&lang=zh
+安康,陕西省,2026-05-17,21,19,Patchy rain nearby,N,4,https://wttr.in/%E5%AE%89%E5%BA%B7?format=j1&lang=zh
+安康,陕西省,2026-05-18,26,16,Light rain,N,4,https://wttr.in/%E5%AE%89%E5%BA%B7?format=j1&lang=zh
+安康,陕西省,2026-05-19,22,14,Mist,N,4,https://wttr.in/%E5%AE%89%E5%BA%B7?format=j1&lang=zh
+商洛,陕西省,2026-05-17,19,15,Light rain shower,NW,4,https://wttr.in/%E5%95%86%E6%B4%9B?format=j1&lang=zh
+商洛,陕西省,2026-05-18,22,10,Mist,NW,4,https://wttr.in/%E5%95%86%E6%B4%9B?format=j1&lang=zh
+商洛,陕西省,2026-05-19,24,11,Partly Cloudy,NW,4,https://wttr.in/%E5%95%86%E6%B4%9B?format=j1&lang=zh
+兰州,甘肃省,2026-05-17,21,13,Patchy light drizzle,WNW,4,https://wttr.in/%E5%85%B0%E5%B7%9E?format=j1&lang=zh
+兰州,甘肃省,2026-05-18,25,15,Clear,WNW,4,https://wttr.in/%E5%85%B0%E5%B7%9E?format=j1&lang=zh
+兰州,甘肃省,2026-05-19,29,14,Clear,WNW,4,https://wttr.in/%E5%85%B0%E5%B7%9E?format=j1&lang=zh
+嘉峪关,甘肃省,2026-05-17,23,11,Partly Cloudy,N,14,https://wttr.in/%E5%98%89%E5%B3%AA%E5%85%B3?format=j1&lang=zh
+嘉峪关,甘肃省,2026-05-18,24,9,Clear,N,14,https://wttr.in/%E5%98%89%E5%B3%AA%E5%85%B3?format=j1&lang=zh
+嘉峪关,甘肃省,2026-05-19,26,15,Clear,N,14,https://wttr.in/%E5%98%89%E5%B3%AA%E5%85%B3?format=j1&lang=zh
+金昌,甘肃省,2026-05-17,20,14,Clear,E,16,https://wttr.in/%E9%87%91%E6%98%8C?format=j1&lang=zh
+金昌,甘肃省,2026-05-18,24,11,Clear,E,16,https://wttr.in/%E9%87%91%E6%98%8C?format=j1&lang=zh
+金昌,甘肃省,2026-05-19,26,13,Clear,E,16,https://wttr.in/%E9%87%91%E6%98%8C?format=j1&lang=zh
+白银,甘肃省,2026-05-17,22,14,Patchy rain nearby,NE,5,https://wttr.in/%E7%99%BD%E9%93%B6?format=j1&lang=zh
+白银,甘肃省,2026-05-18,26,15,Clear,NE,5,https://wttr.in/%E7%99%BD%E9%93%B6?format=j1&lang=zh
+白银,甘肃省,2026-05-19,29,14,Clear,NE,5,https://wttr.in/%E7%99%BD%E9%93%B6?format=j1&lang=zh
+天水,甘肃省,2026-05-17,23,11,Patchy rain nearby,NW,15,https://wttr.in/%E5%A4%A9%E6%B0%B4?format=j1&lang=zh
+天水,甘肃省,2026-05-18,26,9,Clear,NW,15,https://wttr.in/%E5%A4%A9%E6%B0%B4?format=j1&lang=zh
+天水,甘肃省,2026-05-19,26,10,Clear,NW,15,https://wttr.in/%E5%A4%A9%E6%B0%B4?format=j1&lang=zh
+武威,甘肃省,2026-05-17,19,10,Patchy rain nearby,NW,11,https://wttr.in/%E6%AD%A6%E5%A8%81?format=j1&lang=zh
+武威,甘肃省,2026-05-18,25,10,Clear,NW,11,https://wttr.in/%E6%AD%A6%E5%A8%81?format=j1&lang=zh
+武威,甘肃省,2026-05-19,27,12,Clear,NW,11,https://wttr.in/%E6%AD%A6%E5%A8%81?format=j1&lang=zh
+张掖,甘肃省,2026-05-17,23,11,Clear,NNW,14,https://wttr.in/%E5%BC%A0%E6%8E%96?format=j1&lang=zh
+张掖,甘肃省,2026-05-18,25,12,Clear,NNW,14,https://wttr.in/%E5%BC%A0%E6%8E%96?format=j1&lang=zh
+张掖,甘肃省,2026-05-19,28,14,Clear,NNW,14,https://wttr.in/%E5%BC%A0%E6%8E%96?format=j1&lang=zh
+平凉,甘肃省,2026-05-17,20,11,Clear,NNE,10,https://wttr.in/%E5%B9%B3%E5%87%89?format=j1&lang=zh
+平凉,甘肃省,2026-05-18,22,10,Clear,NNE,10,https://wttr.in/%E5%B9%B3%E5%87%89?format=j1&lang=zh
+平凉,甘肃省,2026-05-19,22,10,Clear,NNE,10,https://wttr.in/%E5%B9%B3%E5%87%89?format=j1&lang=zh
+酒泉,甘肃省,2026-05-17,24,13,Partly Cloudy,NNE,16,https://wttr.in/%E9%85%92%E6%B3%89?format=j1&lang=zh
+酒泉,甘肃省,2026-05-18,25,10,Clear,NNE,16,https://wttr.in/%E9%85%92%E6%B3%89?format=j1&lang=zh
+酒泉,甘肃省,2026-05-19,28,17,Clear,NNE,16,https://wttr.in/%E9%85%92%E6%B3%89?format=j1&lang=zh
+庆阳,甘肃省,2026-05-17,16,13,Patchy rain nearby,NNE,17,https://wttr.in/%E5%BA%86%E9%98%B3?format=j1&lang=zh
+庆阳,甘肃省,2026-05-18,24,12,Clear,NNE,17,https://wttr.in/%E5%BA%86%E9%98%B3?format=j1&lang=zh
+庆阳,甘肃省,2026-05-19,22,14,Clear,NNE,17,https://wttr.in/%E5%BA%86%E9%98%B3?format=j1&lang=zh
+定西,甘肃省,2026-05-17,18,8,Patchy rain nearby,NNW,10,https://wttr.in/%E5%AE%9A%E8%A5%BF?format=j1&lang=zh
+定西,甘肃省,2026-05-18,19,12,Clear,NNW,10,https://wttr.in/%E5%AE%9A%E8%A5%BF?format=j1&lang=zh
+定西,甘肃省,2026-05-19,21,10,Clear,NNW,10,https://wttr.in/%E5%AE%9A%E8%A5%BF?format=j1&lang=zh
+陇南,甘肃省,2026-05-17,18,12,Light rain shower,N,9,https://wttr.in/%E9%99%87%E5%8D%97?format=j1&lang=zh
+陇南,甘肃省,2026-05-18,22,11,Clear,N,9,https://wttr.in/%E9%99%87%E5%8D%97?format=j1&lang=zh
+陇南,甘肃省,2026-05-19,22,11,Clear,N,9,https://wttr.in/%E9%99%87%E5%8D%97?format=j1&lang=zh
+临夏,甘肃省,2026-05-17,19,10,Patchy light rain,E,6,https://wttr.in/%E4%B8%B4%E5%A4%8F?format=j1&lang=zh
+临夏,甘肃省,2026-05-18,23,10,Clear,E,6,https://wttr.in/%E4%B8%B4%E5%A4%8F?format=j1&lang=zh
+临夏,甘肃省,2026-05-19,27,10,Clear,E,6,https://wttr.in/%E4%B8%B4%E5%A4%8F?format=j1&lang=zh
+甘南,甘肃省,2026-05-17,13,4,Heavy snow,SSW,6,https://wttr.in/%E7%94%98%E5%8D%97?format=j1&lang=zh
+甘南,甘肃省,2026-05-18,16,3,Patchy rain nearby,SSW,6,https://wttr.in/%E7%94%98%E5%8D%97?format=j1&lang=zh
+甘南,甘肃省,2026-05-19,19,2,Clear,SSW,6,https://wttr.in/%E7%94%98%E5%8D%97?format=j1&lang=zh
+西宁,青海省,2026-05-17,22,9,Clear,ESE,9,https://wttr.in/%E8%A5%BF%E5%AE%81?format=j1&lang=zh
+西宁,青海省,2026-05-18,21,8,Clear,ESE,9,https://wttr.in/%E8%A5%BF%E5%AE%81?format=j1&lang=zh
+西宁,青海省,2026-05-19,26,8,Clear,ESE,9,https://wttr.in/%E8%A5%BF%E5%AE%81?format=j1&lang=zh
+海东,青海省,2026-05-17,16,5,Patchy light drizzle,SE,5,https://wttr.in/%E6%B5%B7%E4%B8%9C?format=j1&lang=zh
+海东,青海省,2026-05-18,17,7,Clear,SE,5,https://wttr.in/%E6%B5%B7%E4%B8%9C?format=j1&lang=zh
+海东,青海省,2026-05-19,22,9,Clear,SE,5,https://wttr.in/%E6%B5%B7%E4%B8%9C?format=j1&lang=zh
+海北,青海省,2026-05-17,9,8,Partly Cloudy,ESE,12,https://wttr.in/%E6%B5%B7%E5%8C%97?format=j1&lang=zh
+海北,青海省,2026-05-18,14,9,Patchy rain nearby,ESE,12,https://wttr.in/%E6%B5%B7%E5%8C%97?format=j1&lang=zh
+海北,青海省,2026-05-19,21,8,Clear,ESE,12,https://wttr.in/%E6%B5%B7%E5%8C%97?format=j1&lang=zh
+黄南,青海省,2026-05-17,16,5,Patchy light drizzle,SE,5,https://wttr.in/%E9%BB%84%E5%8D%97?format=j1&lang=zh
+黄南,青海省,2026-05-18,17,7,Clear,SE,5,https://wttr.in/%E9%BB%84%E5%8D%97?format=j1&lang=zh
+黄南,青海省,2026-05-19,22,9,Clear,SE,5,https://wttr.in/%E9%BB%84%E5%8D%97?format=j1&lang=zh
+海南州,青海省,2026-05-17,12,1,Partly Cloudy,N,15,https://wttr.in/%E6%B5%B7%E5%8D%97%E5%B7%9E?format=j1&lang=zh
+海南州,青海省,2026-05-18,13,5,Overcast,N,15,https://wttr.in/%E6%B5%B7%E5%8D%97%E5%B7%9E?format=j1&lang=zh
+海南州,青海省,2026-05-19,17,6,Clear,N,15,https://wttr.in/%E6%B5%B7%E5%8D%97%E5%B7%9E?format=j1&lang=zh
+果洛,青海省,2026-05-17,12,0,Clear,W,18,https://wttr.in/%E6%9E%9C%E6%B4%9B?format=j1&lang=zh
+果洛,青海省,2026-05-18,8,0,Patchy moderate snow,W,18,https://wttr.in/%E6%9E%9C%E6%B4%9B?format=j1&lang=zh
+果洛,青海省,2026-05-19,12,0,Moderate or heavy snow showers,W,18,https://wttr.in/%E6%9E%9C%E6%B4%9B?format=j1&lang=zh
+玉树,青海省,2026-05-17,5,-4,Clear,NW,17,https://wttr.in/%E7%8E%89%E6%A0%91?format=j1&lang=zh
+玉树,青海省,2026-05-18,7,-2,Clear,NW,17,https://wttr.in/%E7%8E%89%E6%A0%91?format=j1&lang=zh
+玉树,青海省,2026-05-19,8,-3,Clear,NW,17,https://wttr.in/%E7%8E%89%E6%A0%91?format=j1&lang=zh
+海西,青海省,2026-05-17,27,16,Light drizzle,WNW,31,https://wttr.in/%E6%B5%B7%E8%A5%BF?format=j1&lang=zh
+海西,青海省,2026-05-18,26,16,Partly Cloudy,WNW,31,https://wttr.in/%E6%B5%B7%E8%A5%BF?format=j1&lang=zh
+海西,青海省,2026-05-19,28,15,Clear,WNW,31,https://wttr.in/%E6%B5%B7%E8%A5%BF?format=j1&lang=zh
+银川,宁夏回族自治区,2026-05-17,25,17,Partly Cloudy,ENE,4,https://wttr.in/%E9%93%B6%E5%B7%9D?format=j1&lang=zh
+银川,宁夏回族自治区,2026-05-18,29,19,Clear,ENE,4,https://wttr.in/%E9%93%B6%E5%B7%9D?format=j1&lang=zh
+银川,宁夏回族自治区,2026-05-19,31,20,Clear,ENE,4,https://wttr.in/%E9%93%B6%E5%B7%9D?format=j1&lang=zh
+石嘴山,宁夏回族自治区,2026-05-17,24,16,Clear,NW,4,https://wttr.in/%E7%9F%B3%E5%98%B4%E5%B1%B1?format=j1&lang=zh
+石嘴山,宁夏回族自治区,2026-05-18,27,15,Clear,NW,4,https://wttr.in/%E7%9F%B3%E5%98%B4%E5%B1%B1?format=j1&lang=zh
+石嘴山,宁夏回族自治区,2026-05-19,29,16,Clear,NW,4,https://wttr.in/%E7%9F%B3%E5%98%B4%E5%B1%B1?format=j1&lang=zh
+固原,宁夏回族自治区,2026-05-17,20,13,Clear,NE,14,https://wttr.in/%E5%9B%BA%E5%8E%9F?format=j1&lang=zh
+固原,宁夏回族自治区,2026-05-18,22,10,Clear,NE,14,https://wttr.in/%E5%9B%BA%E5%8E%9F?format=j1&lang=zh
+固原,宁夏回族自治区,2026-05-19,23,11,Clear,NE,14,https://wttr.in/%E5%9B%BA%E5%8E%9F?format=j1&lang=zh
+中卫,宁夏回族自治区,2026-05-17,24,16,Clear,NNE,14,https://wttr.in/%E4%B8%AD%E5%8D%AB?format=j1&lang=zh
+中卫,宁夏回族自治区,2026-05-18,28,15,Partly Cloudy,NNE,14,https://wttr.in/%E4%B8%AD%E5%8D%AB?format=j1&lang=zh
+中卫,宁夏回族自治区,2026-05-19,31,17,Clear,NNE,14,https://wttr.in/%E4%B8%AD%E5%8D%AB?format=j1&lang=zh
+吴忠,宁夏回族自治区,2026-05-17,25,17,Partly Cloudy,NNE,4,https://wttr.in/%E5%90%B4%E5%BF%A0?format=j1&lang=zh
+吴忠,宁夏回族自治区,2026-05-18,29,17,Clear,NNE,4,https://wttr.in/%E5%90%B4%E5%BF%A0?format=j1&lang=zh
+吴忠,宁夏回族自治区,2026-05-19,31,18,Clear,NNE,4,https://wttr.in/%E5%90%B4%E5%BF%A0?format=j1&lang=zh
+乌鲁木齐,新疆维吾尔自治区,2026-05-17,19,8,Clear,N,14,https://wttr.in/%E4%B9%8C%E9%B2%81%E6%9C%A8%E9%BD%90?format=j1&lang=zh
+乌鲁木齐,新疆维吾尔自治区,2026-05-18,24,12,Clear,N,14,https://wttr.in/%E4%B9%8C%E9%B2%81%E6%9C%A8%E9%BD%90?format=j1&lang=zh
+乌鲁木齐,新疆维吾尔自治区,2026-05-19,24,10,Clear,N,14,https://wttr.in/%E4%B9%8C%E9%B2%81%E6%9C%A8%E9%BD%90?format=j1&lang=zh
+克拉玛依,新疆维吾尔自治区,2026-05-17,26,13,Clear,SSE,10,https://wttr.in/%E5%85%8B%E6%8B%89%E7%8E%9B%E4%BE%9D?format=j1&lang=zh
+克拉玛依,新疆维吾尔自治区,2026-05-18,30,16,Clear,SSE,10,https://wttr.in/%E5%85%8B%E6%8B%89%E7%8E%9B%E4%BE%9D?format=j1&lang=zh
+克拉玛依,新疆维吾尔自治区,2026-05-19,28,15,Clear,SSE,10,https://wttr.in/%E5%85%8B%E6%8B%89%E7%8E%9B%E4%BE%9D?format=j1&lang=zh
+吐鲁番,新疆维吾尔自治区,2026-05-17,30,16,Clear,SE,5,https://wttr.in/%E5%90%90%E9%B2%81%E7%95%AA?format=j1&lang=zh
+吐鲁番,新疆维吾尔自治区,2026-05-18,32,19,Clear,SE,5,https://wttr.in/%E5%90%90%E9%B2%81%E7%95%AA?format=j1&lang=zh
+吐鲁番,新疆维吾尔自治区,2026-05-19,36,22,Clear,SE,5,https://wttr.in/%E5%90%90%E9%B2%81%E7%95%AA?format=j1&lang=zh
+哈密,新疆维吾尔自治区,2026-05-17,23,11,Clear,W,10,https://wttr.in/%E5%93%88%E5%AF%86?format=j1&lang=zh
+哈密,新疆维吾尔自治区,2026-05-18,27,14,Clear,W,10,https://wttr.in/%E5%93%88%E5%AF%86?format=j1&lang=zh
+哈密,新疆维吾尔自治区,2026-05-19,29,17,Overcast,W,10,https://wttr.in/%E5%93%88%E5%AF%86?format=j1&lang=zh
+昌吉,新疆维吾尔自治区,2026-05-17,23,10,Clear,NE,9,https://wttr.in/%E6%98%8C%E5%90%89?format=j1&lang=zh
+昌吉,新疆维吾尔自治区,2026-05-18,26,15,Clear,NE,9,https://wttr.in/%E6%98%8C%E5%90%89?format=j1&lang=zh
+昌吉,新疆维吾尔自治区,2026-05-19,26,12,Clear,NE,9,https://wttr.in/%E6%98%8C%E5%90%89?format=j1&lang=zh
+博尔塔拉,新疆维吾尔自治区,2026-05-17,23,10,Clear,ESE,7,https://wttr.in/%E5%8D%9A%E5%B0%94%E5%A1%94%E6%8B%89?format=j1&lang=zh
+博尔塔拉,新疆维吾尔自治区,2026-05-18,27,13,Clear,ESE,7,https://wttr.in/%E5%8D%9A%E5%B0%94%E5%A1%94%E6%8B%89?format=j1&lang=zh
+博尔塔拉,新疆维吾尔自治区,2026-05-19,27,13,Clear,ESE,7,https://wttr.in/%E5%8D%9A%E5%B0%94%E5%A1%94%E6%8B%89?format=j1&lang=zh
+巴音郭楞,新疆维吾尔自治区,2026-05-17,31,16,Clear,NNE,19,https://wttr.in/%E5%B7%B4%E9%9F%B3%E9%83%AD%E6%A5%9E?format=j1&lang=zh
+巴音郭楞,新疆维吾尔自治区,2026-05-18,31,18,Clear,NNE,19,https://wttr.in/%E5%B7%B4%E9%9F%B3%E9%83%AD%E6%A5%9E?format=j1&lang=zh
+巴音郭楞,新疆维吾尔自治区,2026-05-19,35,19,Clear,NNE,19,https://wttr.in/%E5%B7%B4%E9%9F%B3%E9%83%AD%E6%A5%9E?format=j1&lang=zh
+阿克苏,新疆维吾尔自治区,2026-05-17,29,16,Clear,SE,12,https://wttr.in/%E9%98%BF%E5%85%8B%E8%8B%8F?format=j1&lang=zh
+阿克苏,新疆维吾尔自治区,2026-05-18,30,20,Partly Cloudy,SE,12,https://wttr.in/%E9%98%BF%E5%85%8B%E8%8B%8F?format=j1&lang=zh
+阿克苏,新疆维吾尔自治区,2026-05-19,31,19,Partly Cloudy,SE,12,https://wttr.in/%E9%98%BF%E5%85%8B%E8%8B%8F?format=j1&lang=zh
+克孜勒苏,新疆维吾尔自治区,2026-05-17,32,19,Clear,SE,7,https://wttr.in/%E5%85%8B%E5%AD%9C%E5%8B%92%E8%8B%8F?format=j1&lang=zh
+克孜勒苏,新疆维吾尔自治区,2026-05-18,34,21,Clear,SE,7,https://wttr.in/%E5%85%8B%E5%AD%9C%E5%8B%92%E8%8B%8F?format=j1&lang=zh
+克孜勒苏,新疆维吾尔自治区,2026-05-19,33,21,Clear,SE,7,https://wttr.in/%E5%85%8B%E5%AD%9C%E5%8B%92%E8%8B%8F?format=j1&lang=zh
+喀什,新疆维吾尔自治区,2026-05-17,32,18,Partly Cloudy,NNE,7,https://wttr.in/%E5%96%80%E4%BB%80?format=j1&lang=zh
+喀什,新疆维吾尔自治区,2026-05-18,33,19,Clear,NNE,7,https://wttr.in/%E5%96%80%E4%BB%80?format=j1&lang=zh
+喀什,新疆维吾尔自治区,2026-05-19,33,20,Clear,NNE,7,https://wttr.in/%E5%96%80%E4%BB%80?format=j1&lang=zh
+和田,新疆维吾尔自治区,2026-05-17,32,18,Clear,E,15,https://wttr.in/%E5%92%8C%E7%94%B0?format=j1&lang=zh
+和田,新疆维吾尔自治区,2026-05-18,34,21,Clear,E,15,https://wttr.in/%E5%92%8C%E7%94%B0?format=j1&lang=zh
+和田,新疆维吾尔自治区,2026-05-19,36,21,Clear,E,15,https://wttr.in/%E5%92%8C%E7%94%B0?format=j1&lang=zh
+伊犁,新疆维吾尔自治区,2026-05-17,32,19,Partly Cloudy,NNW,4,https://wttr.in/%E4%BC%8A%E7%8A%81?format=j1&lang=zh
+伊犁,新疆维吾尔自治区,2026-05-18,31,19,Fog,NNW,4,https://wttr.in/%E4%BC%8A%E7%8A%81?format=j1&lang=zh
+伊犁,新疆维吾尔自治区,2026-05-19,30,19,Partly Cloudy,NNW,4,https://wttr.in/%E4%BC%8A%E7%8A%81?format=j1&lang=zh
+塔城,新疆维吾尔自治区,2026-05-17,14,5,Clear,SW,4,https://wttr.in/%E5%A1%94%E5%9F%8E?format=j1&lang=zh
+塔城,新疆维吾尔自治区,2026-05-18,18,8,Clear,SW,4,https://wttr.in/%E5%A1%94%E5%9F%8E?format=j1&lang=zh
+塔城,新疆维吾尔自治区,2026-05-19,17,2,Clear,SW,4,https://wttr.in/%E5%A1%94%E5%9F%8E?format=j1&lang=zh
+阿勒泰,新疆维吾尔自治区,2026-05-17,13,0,Clear,WSW,9,https://wttr.in/%E9%98%BF%E5%8B%92%E6%B3%B0?format=j1&lang=zh
+阿勒泰,新疆维吾尔自治区,2026-05-18,16,3,Clear,WSW,9,https://wttr.in/%E9%98%BF%E5%8B%92%E6%B3%B0?format=j1&lang=zh
+阿勒泰,新疆维吾尔自治区,2026-05-19,9,-1,Partly Cloudy,WSW,9,https://wttr.in/%E9%98%BF%E5%8B%92%E6%B3%B0?format=j1&lang=zh
+石河子,新疆维吾尔自治区,2026-05-17,23,10,Clear,NNE,4,https://wttr.in/%E7%9F%B3%E6%B2%B3%E5%AD%90?format=j1&lang=zh
+石河子,新疆维吾尔自治区,2026-05-18,27,14,Clear,NNE,4,https://wttr.in/%E7%9F%B3%E6%B2%B3%E5%AD%90?format=j1&lang=zh
+石河子,新疆维吾尔自治区,2026-05-19,27,14,Clear,NNE,4,https://wttr.in/%E7%9F%B3%E6%B2%B3%E5%AD%90?format=j1&lang=zh
+阿拉尔,新疆维吾尔自治区,2026-05-17,26,13,Partly Cloudy,N,7,https://wttr.in/%E9%98%BF%E6%8B%89%E5%B0%94?format=j1&lang=zh
+阿拉尔,新疆维吾尔自治区,2026-05-18,27,15,Clear,N,7,https://wttr.in/%E9%98%BF%E6%8B%89%E5%B0%94?format=j1&lang=zh
+阿拉尔,新疆维吾尔自治区,2026-05-19,28,17,Clear,N,7,https://wttr.in/%E9%98%BF%E6%8B%89%E5%B0%94?format=j1&lang=zh
+图木舒克,新疆维吾尔自治区,2026-05-17,32,18,Clear,SW,4,https://wttr.in/%E5%9B%BE%E6%9C%A8%E8%88%92%E5%85%8B?format=j1&lang=zh
+图木舒克,新疆维吾尔自治区,2026-05-18,32,21,Partly Cloudy,SW,4,https://wttr.in/%E5%9B%BE%E6%9C%A8%E8%88%92%E5%85%8B?format=j1&lang=zh
+图木舒克,新疆维吾尔自治区,2026-05-19,33,21,Clear,SW,4,https://wttr.in/%E5%9B%BE%E6%9C%A8%E8%88%92%E5%85%8B?format=j1&lang=zh
+五家渠,新疆维吾尔自治区,2026-05-17,23,10,Clear,NE,10,https://wttr.in/%E4%BA%94%E5%AE%B6%E6%B8%A0?format=j1&lang=zh
+五家渠,新疆维吾尔自治区,2026-05-18,27,15,Clear,NE,10,https://wttr.in/%E4%BA%94%E5%AE%B6%E6%B8%A0?format=j1&lang=zh
+五家渠,新疆维吾尔自治区,2026-05-19,27,12,Clear,NE,10,https://wttr.in/%E4%BA%94%E5%AE%B6%E6%B8%A0?format=j1&lang=zh
+北屯,新疆维吾尔自治区,2026-05-17,19,9,Clear,NNW,12,https://wttr.in/%E5%8C%97%E5%B1%AF?format=j1&lang=zh
+北屯,新疆维吾尔自治区,2026-05-18,21,12,Clear,NNW,12,https://wttr.in/%E5%8C%97%E5%B1%AF?format=j1&lang=zh
+北屯,新疆维吾尔自治区,2026-05-19,15,10,Clear,NNW,12,https://wttr.in/%E5%8C%97%E5%B1%AF?format=j1&lang=zh
+铁门关,新疆维吾尔自治区,2026-05-17,17,16,Patchy rain nearby,E,5,https://wttr.in/%E9%93%81%E9%97%A8%E5%85%B3?format=j1&lang=zh
+铁门关,新疆维吾尔自治区,2026-05-18,22,15,Light rain,E,5,https://wttr.in/%E9%93%81%E9%97%A8%E5%85%B3?format=j1&lang=zh
+铁门关,新疆维吾尔自治区,2026-05-19,25,15,Cloudy,E,5,https://wttr.in/%E9%93%81%E9%97%A8%E5%85%B3?format=j1&lang=zh
+双河,新疆维吾尔自治区,2026-05-17,23,10,Clear,ESE,7,https://wttr.in/%E5%8F%8C%E6%B2%B3?format=j1&lang=zh
+双河,新疆维吾尔自治区,2026-05-18,27,13,Clear,ESE,7,https://wttr.in/%E5%8F%8C%E6%B2%B3?format=j1&lang=zh
+双河,新疆维吾尔自治区,2026-05-19,27,13,Clear,ESE,7,https://wttr.in/%E5%8F%8C%E6%B2%B3?format=j1&lang=zh
+可克达拉,新疆维吾尔自治区,2026-05-17,27,10,Clear,W,6,https://wttr.in/%E5%8F%AF%E5%85%8B%E8%BE%BE%E6%8B%89?format=j1&lang=zh
+可克达拉,新疆维吾尔自治区,2026-05-18,29,12,Clear,W,6,https://wttr.in/%E5%8F%AF%E5%85%8B%E8%BE%BE%E6%8B%89?format=j1&lang=zh
+可克达拉,新疆维吾尔自治区,2026-05-19,29,13,Clear,W,6,https://wttr.in/%E5%8F%AF%E5%85%8B%E8%BE%BE%E6%8B%89?format=j1&lang=zh
+香港,香港特别行政区,2026-05-17,25,24,Patchy rain nearby,E,40,https://wttr.in/%E9%A6%99%E6%B8%AF?format=j1&lang=zh
+香港,香港特别行政区,2026-05-18,25,25,Patchy rain nearby,E,40,https://wttr.in/%E9%A6%99%E6%B8%AF?format=j1&lang=zh
+香港,香港特别行政区,2026-05-19,27,25,Light rain shower,E,40,https://wttr.in/%E9%A6%99%E6%B8%AF?format=j1&lang=zh
+澳门,澳门特别行政区,2026-05-17,26,24,Patchy rain nearby,E,39,https://wttr.in/%E6%BE%B3%E9%97%A8?format=j1&lang=zh
+澳门,澳门特别行政区,2026-05-18,27,25,Light rain shower,E,39,https://wttr.in/%E6%BE%B3%E9%97%A8?format=j1&lang=zh
+澳门,澳门特别行政区,2026-05-19,27,25,Patchy rain nearby,E,39,https://wttr.in/%E6%BE%B3%E9%97%A8?format=j1&lang=zh
+台北,台湾省,2026-05-17,27,22,Patchy rain nearby,ESE,28,https://wttr.in/%E5%8F%B0%E5%8C%97?format=j1&lang=zh
+台北,台湾省,2026-05-18,29,20,Clear,ESE,28,https://wttr.in/%E5%8F%B0%E5%8C%97?format=j1&lang=zh
+台北,台湾省,2026-05-19,29,22,Clear,ESE,28,https://wttr.in/%E5%8F%B0%E5%8C%97?format=j1&lang=zh
+高雄,台湾省,2026-05-17,28,26,Partly Cloudy,WSW,17,https://wttr.in/%E9%AB%98%E9%9B%84?format=j1&lang=zh
+高雄,台湾省,2026-05-18,28,26,Light rain shower,WSW,17,https://wttr.in/%E9%AB%98%E9%9B%84?format=j1&lang=zh
+高雄,台湾省,2026-05-19,28,26,Patchy rain nearby,WSW,17,https://wttr.in/%E9%AB%98%E9%9B%84?format=j1&lang=zh
+台中,台湾省,2026-05-17,28,23,Partly Cloudy,NW,10,https://wttr.in/%E5%8F%B0%E4%B8%AD?format=j1&lang=zh
+台中,台湾省,2026-05-18,28,23,Patchy rain nearby,NW,10,https://wttr.in/%E5%8F%B0%E4%B8%AD?format=j1&lang=zh
+台中,台湾省,2026-05-19,29,23,Partly Cloudy,NW,10,https://wttr.in/%E5%8F%B0%E4%B8%AD?format=j1&lang=zh
+台南,台湾省,2026-05-17,30,26,Partly Cloudy,WSW,16,https://wttr.in/%E5%8F%B0%E5%8D%97?format=j1&lang=zh
+台南,台湾省,2026-05-18,29,26,Patchy light drizzle,WSW,16,https://wttr.in/%E5%8F%B0%E5%8D%97?format=j1&lang=zh
+台南,台湾省,2026-05-19,30,26,Clear,WSW,16,https://wttr.in/%E5%8F%B0%E5%8D%97?format=j1&lang=zh
+基隆,台湾省,2026-05-17,25,23,Patchy rain nearby,ESE,30,https://wttr.in/%E5%9F%BA%E9%9A%86?format=j1&lang=zh
+基隆,台湾省,2026-05-18,26,22,Patchy rain nearby,ESE,30,https://wttr.in/%E5%9F%BA%E9%9A%86?format=j1&lang=zh
+基隆,台湾省,2026-05-19,28,22,Clear,ESE,30,https://wttr.in/%E5%9F%BA%E9%9A%86?format=j1&lang=zh
+嘉义,台湾省,2026-05-17,31,23,Partly Cloudy,W,12,https://wttr.in/%E5%98%89%E4%B9%89?format=j1&lang=zh
+嘉义,台湾省,2026-05-18,30,24,Patchy rain nearby,W,12,https://wttr.in/%E5%98%89%E4%B9%89?format=j1&lang=zh
+嘉义,台湾省,2026-05-19,31,24,Partly Cloudy,W,12,https://wttr.in/%E5%98%89%E4%B9%89?format=j1&lang=zh
+桃园,台湾省,2026-05-17,26,20,Fog,ENE,7,https://wttr.in/%E6%A1%83%E5%9B%AD?format=j1&lang=zh
+桃园,台湾省,2026-05-18,22,18,Light rain shower,ENE,7,https://wttr.in/%E6%A1%83%E5%9B%AD?format=j1&lang=zh
+桃园,台湾省,2026-05-19,19,18,Light drizzle,ENE,7,https://wttr.in/%E6%A1%83%E5%9B%AD?format=j1&lang=zh
+新北,台湾省,2026-05-17,28,22,Clear,ESE,26,https://wttr.in/%E6%96%B0%E5%8C%97?format=j1&lang=zh
+新北,台湾省,2026-05-18,30,20,Clear,ESE,26,https://wttr.in/%E6%96%B0%E5%8C%97?format=j1&lang=zh
+新北,台湾省,2026-05-19,30,22,Partly Cloudy,ESE,26,https://wttr.in/%E6%96%B0%E5%8C%97?format=j1&lang=zh
+宜兰,台湾省,2026-05-17,26,22,Patchy rain nearby,SE,15,https://wttr.in/%E5%AE%9C%E5%85%B0?format=j1&lang=zh
+宜兰,台湾省,2026-05-18,26,22,Patchy rain nearby,SE,15,https://wttr.in/%E5%AE%9C%E5%85%B0?format=j1&lang=zh
+宜兰,台湾省,2026-05-19,27,22,Mist,SE,15,https://wttr.in/%E5%AE%9C%E5%85%B0?format=j1&lang=zh
+花莲,台湾省,2026-05-17,22,18,Light rain shower,ESE,4,https://wttr.in/%E8%8A%B1%E8%8E%B2?format=j1&lang=zh
+花莲,台湾省,2026-05-18,21,19,Moderate or heavy rain shower,ESE,4,https://wttr.in/%E8%8A%B1%E8%8E%B2?format=j1&lang=zh
+花莲,台湾省,2026-05-19,18,16,Light rain shower,ESE,4,https://wttr.in/%E8%8A%B1%E8%8E%B2?format=j1&lang=zh
+台东,台湾省,2026-05-17,19,16,Clear,SE,24,https://wttr.in/%E5%8F%B0%E4%B8%9C?format=j1&lang=zh
+台东,台湾省,2026-05-18,18,16,Clear,SE,24,https://wttr.in/%E5%8F%B0%E4%B8%9C?format=j1&lang=zh
+台东,台湾省,2026-05-19,17,16,Light drizzle,SE,24,https://wttr.in/%E5%8F%B0%E4%B8%9C?format=j1&lang=zh
+澎湖,台湾省,2026-05-17,32,20,Clear,SSE,22,https://wttr.in/%E6%BE%8E%E6%B9%96?format=j1&lang=zh
+澎湖,台湾省,2026-05-18,23,20,Partly Cloudy,SSE,22,https://wttr.in/%E6%BE%8E%E6%B9%96?format=j1&lang=zh
+澎湖,台湾省,2026-05-19,21,19,Light rain,SSE,22,https://wttr.in/%E6%BE%8E%E6%B9%96?format=j1&lang=zh
+新竹,台湾省,2026-05-17,30,23,Partly Cloudy,NW,6,https://wttr.in/%E6%96%B0%E7%AB%B9?format=j1&lang=zh
+新竹,台湾省,2026-05-18,29,24,Partly Cloudy,NW,6,https://wttr.in/%E6%96%B0%E7%AB%B9?format=j1&lang=zh
+新竹,台湾省,2026-05-19,28,24,Overcast,NW,6,https://wttr.in/%E6%96%B0%E7%AB%B9?format=j1&lang=zh
